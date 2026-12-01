@@ -291,6 +291,8 @@ The database will continue to be developed over the coming years in different ve
 
 We are continually adding new data to the OpenDengue repository. If you are aware of publicly available data that we have not yet found, please [contribute](https://opendengue.org/contribute.html) or [get in touch](mailto:contribute@opendengue.org).
 
+<!-- The source PowerPoint for the icon images (e.g. Sum_icons.png) is kept outside this repository, in 11_DENData/02_Data_summary_figs. -->
+
 ![](assets/figure/Sum_icons.png)
 
 
