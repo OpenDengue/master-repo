@@ -1,8 +1,9 @@
 project:
   type: website
-  output-dir: docs
+  output-dir: _site
   render:
     - "*.qmd" # This tells Quarto to render all .qmd files directly in the root folder
+    - "!docs/" # Old published copy of the site; never render or overwrite it
   resources:
     - heatmap.csv
     - assets/**
