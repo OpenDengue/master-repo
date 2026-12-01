@@ -3,7 +3,7 @@ title: "OpenDengue"
 description: "A global database of publicly available dengue case data"
 format: html
 site-url: opendengue.org
-image: "https://raw.githubusercontent.com/OpenDengue/master-repo/main/docs/logo/thumbnail.png"
+image: "https://opendengue.org/assets/logo/thumbnail.png"
 image-alt: "OpenDengue Logo"
 twitter-card: summary_large_image
 twitter-creator: "@OliverBrady1"

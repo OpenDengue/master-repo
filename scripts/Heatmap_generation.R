@@ -320,7 +320,7 @@ p <- subplot(style(p1, showlegend = F), p2, nrows = 1, margin = 0.08) %>%
     title = "Best temporal resolution available"
   )
 
-saveWidget(p, paste0(git_path, "docs/figure/heatmap_temporal_", today, ".html"), selfcontained = T, libdir = "lib")
+saveWidget(p, paste0(git_path, "assets/figure/heatmap_temporal_", today, ".html"), selfcontained = T, libdir = "lib")
 
 plyr::count(dt_heatmap$T_res_nm)
 
@@ -354,7 +354,7 @@ combined <- combined + plot_layout(guides = "collect") +
   )
 
 
-ggsave(paste0(git_path, "docs/figure/heatmap_temporal_", today, ".png"), combined, height = 6.4, width = 10.8, dpi = 300, bg = "white")
+ggsave(paste0(git_path, "assets/figure/heatmap_temporal_", today, ".png"), combined, height = 6.4, width = 10.8, dpi = 300, bg = "white")
 
 
 
@@ -377,8 +377,8 @@ p <- subplot(style(p1, showlegend = F), p2, nrows = 1, margin = 0.08) %>%
     ),
     title = "Best spatial resolution available"
   )
-# htmltools::save_html(p,"docs/figure/heatmap_spatial_.html")
-saveWidget(p, paste0(git_path, "docs/figure/heatmap_spatial_", today, ".html"), selfcontained = T, libdir = "lib")
+# htmltools::save_html(p,"assets/figure/heatmap_spatial_.html")
+saveWidget(p, paste0(git_path, "assets/figure/heatmap_spatial_", today, ".html"), selfcontained = T, libdir = "lib")
 
 # image
 PAHO_spat <- heatmap_base(dt_heatmap[!dt_heatmap$Year == 2025, ], "Americas", "spatial", subregion = TRUE) + xlab(NULL) + ylab(NULL) +
@@ -408,4 +408,4 @@ combined2 <- combined2 + plot_layout(guides = "collect") +
       family = "Open Sans", hjust = 0.5
     ))
   )
-ggsave(filename = paste0(git_path, "docs/figure/heatmap_spatial_", today, ".png"), combined2, height = 6.4, width = 10.8, units = "in", dpi = 300, bg = "white")
+ggsave(filename = paste0(git_path, "assets/figure/heatmap_spatial_", today, ".png"), combined2, height = 6.4, width = 10.8, units = "in", dpi = 300, bg = "white")
