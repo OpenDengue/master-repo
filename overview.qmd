@@ -71,3 +71,27 @@ knitr::include_graphics("assets/flowchart/flow_condense.png")
 ```
 
 
+
+## Gap-filled data
+The gap-filled data are built from the OpenDengue raw data (temporal extract V1.3.1) and additional data collected for this work. The main steps are below.
+
+1. **Data selection.** For each country-year, a data selection algorithm picks the best record across temporal resolutions (annual, monthly and weekly). Where both annual and sub-annual data exist, their totals are compared, and the records are kept or scaled so that they agree.
+2. **Annual totals for countries without data.** In emerging epidemic settings, years with no data are set to zero cases. Otherwise, annual totals are estimated from IHME (GBD) estimates scaled to the country's own data, or from the median of the closest observed years, with uncertainty.
+3. **Gap filling.** Missing weeks and months are imputed with Bayesian spatio-temporal models, first at weekly and then at monthly resolution. Country-years with only an annual total are disaggregated to months. The models were chosen by simulating artificial gaps and comparing candidate models.
+4. **Multiple imputation.** The whole process is repeated 50 times, each with 100 disaggregation draws (5,000 draws in total). The released estimates are the mean of the draws, with a 95% interval from the 2.5th and 97.5th percentiles.
+
+```{r}
+#| echo: false
+#| fig-cap: "Overview of the gap-filling workflow."
+#| fig-alt: "Flowchart of the gap-filling workflow, from data selection and annual total estimation to multiple imputation and pooled monthly estimates."
+
+knitr::include_graphics("assets/figure/gap_filling_workflow.png")
+```
+
+```{r}
+#| echo: false
+#| fig-cap: "Data selection algorithm and annual total estimation."
+#| fig-alt: "Flowchart of how the best record is selected for each country-year, and how annual totals are estimated for countries without data."
+
+knitr::include_graphics("assets/figure/gap_filling_data_selection.png")
+```

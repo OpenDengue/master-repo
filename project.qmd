@@ -13,6 +13,10 @@ OpenDengue is a project run by researchers at the London School of Hygiene and T
 To build and maintain a freely available globally comprehensive database of historical and current dengue case data at the highest spatial and temporal resolution possible.
 
 
+## Gap-filled data
+In 2026 we added gap-filled data to OpenDengue. These are modelled monthly estimates of dengue cases for every country from 1990 to 2024, built from the OpenDengue raw data. See the [gap-filled data page](data_imputed.html) and the paper (link to be added) for details.
+
+
 ## The challenge
 While many countries regularly publish dengue case statistics, they can often be difficult to find and no single database aggregates data from multiple countries to assess trends at the global level. While important progress has been made with platforms like [project TYCHO](https://www.tycho.pitt.edu) and the [PAHO PLISA system](https://www3.paho.org/data/index.php/en/mnu-topics/indicadores-dengue-en.html), such databases only cover specific countries or do not include the historical data that is so important for understanding long term trends. Locating, extracting, processing and standardising data all takes time but is essential to enable re-use and re-analysis
 

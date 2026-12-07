@@ -22,3 +22,6 @@ data/releases/V1.3.1/Temporal_extract_V1_3_1.csv
 
 /.quarto/
 /_site/
+
+# Regional extract CSVs written by scripts/resources.R (the website serves the zipped copies)
+assets/*_extract_*.csv

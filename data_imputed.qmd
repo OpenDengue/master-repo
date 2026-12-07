@@ -1,0 +1,352 @@
+---
+title: "OpenDengue gap-filled data"
+format:
+  html:
+    self-contained: false
+    code-fold: false
+    theme: flatly
+    css: styles.css
+    toc: true
+---
+
+```{=html}
+<style>
+/* chart colours and small parts used only on this page */
+:root{--accent:#3d6683;--accent-dark:#2e4f66;--accent-soft:#eaf0f4;--ink:#333333;--muted:#5f6b76;--line:#dfe3e7;--card:#ffffff;--est:#3d6683;--band:rgba(61,102,131,.16);
+  --c-imp:#f47230;--c-dis:#257de0;--c-raw:#dde2e6;--c-zero:#f2a600;--field-line:#cccccc;--field:#ffffff}
+.ctl{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-bottom:8px}
+.chk{display:flex;align-items:center;gap:8px;min-height:36px;font-size:14.875px}
+.chk input{width:18px;height:18px;accent-color:var(--accent)}
+.tabs{display:flex;flex-wrap:wrap;gap:6px}
+.tabs button{font:400 14.875px "Open Sans",sans-serif;min-height:36px;padding:4px 12px;border:1px solid var(--field-line);border-radius:18px;background:var(--field);color:var(--ink);cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14.875px;color:var(--muted);margin:6px 0 4px}
+.key i{display:inline-block;width:14px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.key .ln{height:3px;width:18px;vertical-align:3px}
+.key-strip{justify-content:center;margin-top:-4px}
+.fig{position:relative;height:clamp(360px,48vh,480px)}
+#chart{position:absolute;inset:0}
+.status{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:14px}
+.ph{display:inline-block;border:1px dashed var(--muted);border-radius:4px;padding:0 6px;color:var(--muted);font-size:14px}
+#xMsg{font-size:14.875px;color:var(--muted);margin-top:8px}
+.dataTables_wrapper{overflow-x:auto}
+/* page identity: a note box at the top and slate blue accents (buttons, section headings) */
+.gf-banner{background:var(--accent-soft);border:1px solid #c9d7e1;border-radius:8px;padding:12px 16px;margin:0 0 20px;color:#2e4f66;font-size:15px}
+.gf-banner a{color:var(--accent);font-weight:600}
+/* the two full-data download buttons sit on separate rows */
+#global-download-buttons a{display:block;width:fit-content}
+#global-download-buttons .btn{margin-top:8px}
+#quarto-document-content .btn,#global-download-buttons .btn{background-color:var(--accent)}
+#quarto-document-content .btn:hover,#global-download-buttons .btn:hover{background-color:var(--accent-dark)}
+#quarto-document-content h3{border-bottom:2px solid var(--accent);padding-bottom:4px}
+</style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/datatables.net-dt@1.13.8/css/jquery.dataTables.min.css">
+```
+
+<div class="gf-banner">You are viewing the <b>gap-filled data</b>, which are modelled. For raw data, see <a href="data.html">Data (raw data)</a>.</div>
+
+The gap-filled data keep the reported monthly cases from the raw data and use models to estimate the missing months, with a 95% interval for each estimate. Together they give a complete monthly series for 143 countries from 1990 to 2024. Reported data are often missing for some months or years, or are only available as annual totals. We use a range of imputation and disaggregation models to fill these gaps.
+
+::: {.form-section}
+
+### Download gap-filled data for specific countries and date ranges
+
+<div class="form-group">
+  <label for="xRegion">Region</label>
+  <select id="xRegion" class="form-control"><option value="" disabled selected>Select</option></select>
+</div>
+
+<div class="form-group">
+  <label for="xCountry">Country</label>
+  <select id="xCountry" multiple="multiple" style="width: 100%;"></select>
+</div>
+
+<div class="date-range-container">
+  <label for="xFrom">Start Date:</label>
+  <input type="date" id="xFrom" min="1990-01-01" max="2024-12-31" value="1990-01-01" />
+  <label for="xTo">End Date:</label>
+  <input type="date" id="xTo" min="1990-01-01" max="2024-12-31" value="2024-12-31" />
+</div>
+
+<button id="xPreview" class="btn btn-primary mt-2">Preview Filtered Data</button>
+<button id="xDownload" class="btn btn-success mt-2">Download Filtered CSV</button>
+<p id="xMsg">Select a region. With no country selected, all countries in the region are included.</p>
+
+:::
+
+#### Preview Table
+
+<p id="xPreviewEmpty" class="empty-state">Select data above and click <b>Preview Filtered Data</b>.</p>
+<table id="xTable" class="display" style="width:100%"></table>
+
+#### Data Visualisations
+
+<p id="plotsEmpty" class="empty-state">Select data above and click <b>Preview Filtered Data</b>.</p>
+<div id="chartArea" hidden>
+<div class="ctl">
+<div id="chartTabs" class="tabs" role="tablist" aria-label="Country shown in the chart"></div>
+<label class="chk" for="showBand"><input type="checkbox" id="showBand" checked>Show 95% interval</label>
+</div>
+<div class="key" aria-hidden="true"><span><i class="ln" style="background:var(--est)"></i>Estimate (dengue_total_scaled)</span><span><i style="background:var(--band)"></i>95% interval</span></div>
+<div class="fig"><div id="chart" role="img" aria-label="Monthly dengue cases with 95% interval"></div><div class="status" id="status">Loading data…</div></div>
+<div class="key key-strip" aria-hidden="true"><span><i style="background:#dde2e6"></i>Raw reported</span><span><i style="background:#f47230"></i>Imputed</span><span><i style="background:#257de0"></i>Disaggregated</span><span><i style="background:#f2a600"></i>Assumed zero</span></div>
+</div>
+
+### Download global data
+
+Download the full gap-filled data or visit the [OpenDengue gap-filling repository](https://github.com/ahyoung-lim/OD_gap_filling_public).
+
+<div id="global-download-buttons">
+<a href="https://raw.githubusercontent.com/ahyoung-lim/OD_gap_filling_public/main/runs/mi_full/mi50/opendengue_gap_filled_MI.csv"><button class="btn btn-info"><i class="fa fa-save"></i> Download monthly cases for all countries</button></a>
+<a href="https://raw.githubusercontent.com/ahyoung-lim/OD_gap_filling_public/main/runs/mi_full/descriptive_summary/country_year_totals_MI.csv"><button class="btn btn-info"><i class="fa fa-save"></i> Download yearly totals for all countries</button></a>
+</div>
+
+### Suggested citation
+
+The preferred citation for the OpenDengue gap-filled data is the citation of the associated <span class="ph">research paper (link to be added)</span> in addition to the repository link to the version of the data used:
+
+::: {.citation-box}
+"<span class="ph">Authors. Title of the gap-filling paper. Journal. Year.</span>"
+
+"<span class="ph">Authors. OpenDengue gap-filled data. Version [1.0]. Zenodo; Year. Available from: DOI.</span>"
+:::
+
+### Data definitions
+
+| Column | Description |
+|---|---|
+| `adm_0_name`, `ISO_A0` | Country name and ISO3 code |
+| `Year`, `month`, `time_seq` | Year, month (1-12), and month index from January 1990 |
+| `pop_est` | Population estimates from the [UN World Population Prospects 2024](https://population.un.org/wpp/) |
+| `lat_band`, `od_region` | Latitude band and region |
+| `dengue_total_scaled` | Monthly cases (point estimate, mean over the posterior draws of the 50 imputation runs; the months of a country-year sum to its annual total) |
+| `dengue_lwr_scaled`, `dengue_upr_scaled` | 95% interval (2.5th and 97.5th percentiles of the draws) |
+| `imputed_weekly`, `imputed_monthly` | Month filled by the weekly or the monthly model |
+| `disaggregated_yearly` | Month distributed from an annual total (no sub-annual data) |
+
+### Limitations
+* Imputed and disaggregated months are model estimates, not reported counts. Use the 95% intervals with the point estimates, especially for countries and years with little reported data.
+* For country-years with only an annual total, the split across months comes from the model, not from reported data. The annual total is kept.
+* Assumed-zero months are set to zero by rule, not reported as zero. The true number of cases in these months may be small but above zero.
+* The estimates are of reported dengue cases. As with the raw data, reported cases are likely to be a small subset of all dengue infections, and differences in surveillance and reporting between countries and over time remain in the estimates.
+
+```{=html}
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/datatables.net@1.13.8/js/jquery.dataTables.min.js"></script>
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+<script>
+{
+  const $ = id => document.getElementById(id);
+  const TYPE = {W: "Imputed (weekly model)", M: "Imputed (monthly model)", Y: "Disaggregated from annual total", Z: "Assumed zero", "": "Raw reported"};
+  const cat = f => f === "W" || f === "M" ? "imp" : f === "Y" ? "dis" : f === "Z" ? "zero" : "raw";
+  const MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  const Y0 = 1990, NM = 420;
+  let byIso = new Map(), countries = [];
+
+
+  function parseCSV(t) {
+    const out = []; let row = [], f = "", q = false;
+    for (let i = 0; i < t.length; i++) {
+      const c = t[i];
+      if (q) { if (c === '"') { if (t[i + 1] === '"') { f += '"'; i++; } else q = false; } else f += c; }
+      else if (c === '"') q = true;
+      else if (c === ",") { row.push(f); f = ""; }
+      else if (c === "\n" || c === "\r") { if (c === "\r" && t[i + 1] === "\n") i++; row.push(f); out.push(row); row = []; f = ""; }
+      else f += c;
+    }
+    if (f || row.length) { row.push(f); out.push(row); }
+    return out;
+  }
+
+  const probe = document.createElement("span"); probe.style.display = "none"; document.body.appendChild(probe);
+  const col = v => { probe.style.color = `var(${v})`; return getComputedStyle(probe).color; };
+  const fmt = n => Math.round(n).toLocaleString("en-GB");
+
+  // The chart shows the countries chosen in the explorer above (no second selection)
+  let chartIsos = [], chartIso = null, chartRange = ["1990-01-01", "2024-12-31"];
+  function renderTabs() {
+    const box = $("chartTabs"); box.textContent = "";
+    const meta = new Map(countries.map(c => [c.iso, c]));
+    chartIsos.forEach(iso => {
+      const b = document.createElement("button");
+      b.type = "button"; b.setAttribute("role", "tab");
+      b.setAttribute("aria-selected", String(iso === chartIso));
+      b.textContent = meta.get(iso).name;
+      b.addEventListener("click", () => { chartIso = iso; renderTabs(); drawChart(); });
+      box.appendChild(b);
+    });
+    box.hidden = chartIsos.length < 2;
+  }
+  function showChartFor(isos, from, to) {
+    if (!isos.length) {
+      $("chartArea").hidden = true;
+      $("plotsEmpty").innerHTML = "No data to chart for these filters.";
+      $("plotsEmpty").hidden = false;
+      return;
+    }
+    chartIsos = isos;
+    if (!isos.includes(chartIso)) chartIso = isos[0];
+    chartRange = [from, to];
+    $("plotsEmpty").hidden = true;
+    $("chartArea").hidden = false;
+    renderTabs(); drawChart();
+  }
+
+  /* ---- line chart ---- */
+  function drawChart() {
+    const iso = chartIso; const d = byIso.get(iso); if (!d) return;
+    const x = d.map(r => `${r.y}-${String(r.m).padStart(2, "0")}-15`);
+    const hover = d.map(r => [`${MON[r.m - 1]} ${r.y}`, fmt(r.e), (cat(r.f) === "imp" || cat(r.f) === "dis") ? `<br>95% interval: ${fmt(r.l)} to ${fmt(r.u)}` : "", TYPE[r.f]]);
+    const ink = col("--ink"), muted = col("--muted"), line = col("--line"), card = col("--card");
+    const traces = [];
+    if ($("showBand").checked) {
+      // Draw the 95% interval only over imputed or disaggregated months;
+      // raw reported and assumed-zero months have no interval to show.
+      const band = col("--band");
+      let i = 0;
+      while (i < d.length) {
+        if (cat(d[i].f) !== "imp" && cat(d[i].f) !== "dis") { i++; continue; }
+        let j = i; while (j + 1 < d.length && (cat(d[j + 1].f) === "imp" || cat(d[j + 1].f) === "dis")) j++;
+        const xs = x.slice(i, j + 1);
+        traces.push({x: xs, y: d.slice(i, j + 1).map(r => r.u), type: "scatter", mode: "lines", line: {width: 0}, hoverinfo: "skip"});
+        traces.push({x: xs, y: d.slice(i, j + 1).map(r => r.l), type: "scatter", mode: "lines", line: {width: 0}, fill: "tonexty", fillcolor: band, hoverinfo: "skip"});
+        i = j + 1;
+      }
+    }
+    traces.push({x, y: d.map(r => r.e), type: "scatter", mode: "lines", line: {color: col("--est"), width: 2}, customdata: hover,
+      hovertemplate: "<b>%{customdata[0]}</b><br>Estimate: %{customdata[1]}%{customdata[2]}<br>%{customdata[3]}<extra></extra>"});
+    [["imp", "--c-imp"], ["dis", "--c-dis"], ["raw", "--c-raw"], ["zero", "--c-zero"]].forEach(([k, v]) => {
+      const idx = d.map((r, i) => cat(r.f) === k ? i : -1).filter(i => i >= 0);
+      if (idx.length) traces.push({x: idx.map(i => x[i]), y: idx.map(() => 1), yaxis: "y2", type: "bar", width: 31 * 86400000, marker: {color: col(v)}, hoverinfo: "skip"});
+    });
+    const narrow = $("chart").clientWidth < 520;
+    Plotly.react("chart", traces, {
+      margin: {l: narrow ? 46 : 64, r: 12, t: 8, b: 36}, paper_bgcolor: card, plot_bgcolor: card,
+      font: {family: "Open Sans, sans-serif", size: 12, color: muted}, showlegend: false, bargap: 0, dragmode: false,
+      hovermode: "x", hoverlabel: {bgcolor: card, bordercolor: line, font: {color: ink, size: 13}},
+      xaxis: {type: "date", anchor: "y2", fixedrange: true, showgrid: false, linecolor: line, tickformat: "%Y", dtick: narrow ? "M120" : "M60", range: chartRange, showspikes: true, spikemode: "across", spikethickness: 1, spikecolor: muted, spikedash: "dot"},
+      yaxis: {domain: [0.12, 1], fixedrange: true, rangemode: "tozero", gridcolor: line, zeroline: false, tickformat: ",~s", title: narrow ? "" : {text: "Cases per month", font: {size: 12}}},
+      yaxis2: {domain: [0, 0.06], range: [0, 1], showticklabels: false, showgrid: false, zeroline: false, fixedrange: true}
+    }, {displayModeBar: false, responsive: true, scrollZoom: false});
+  }
+
+
+  function drawAll() { drawChart(); }
+
+  /* ---- download explorer (same steps as the raw data explorer) ---- */
+  const TYPE_OUT = {W: "imputed", M: "imputed", Y: "disaggregated", Z: "assumed_zero", "": "raw_reported"};
+  const hasS2 = !!(window.jQuery && jQuery.fn.select2);
+  function fillXCountries() {
+    const reg = $("xRegion").value, sel = $("xCountry");
+    sel.textContent = "";
+    countries.filter(c => c.region === reg).forEach(c => sel.add(new Option(c.name, c.iso)));
+    if (hasS2) jQuery(sel).val(null).trigger("change");
+  }
+  function filtered() {
+    const reg = $("xRegion").value;
+    if (!reg) return null;
+    let isos = [...$("xCountry").selectedOptions].map(o => o.value);
+    if (!isos.length) isos = countries.filter(c => c.region === reg).map(c => c.iso);
+    const ym = s => { const [y, m] = (s || "").split("-").map(Number); return y * 12 + (m - 1); };
+    let a = ym($("xFrom").value || "1990-01-01"), b = ym($("xTo").value || "2024-12-31");
+    if (a > b) [a, b] = [b, a];
+    const meta = new Map(countries.map(c => [c.iso, c])), out = [];
+    isos.forEach(iso => byIso.get(iso).forEach(r => { const t = r.y * 12 + r.m - 1; if (t >= a && t <= b) out.push([meta.get(iso), r]); }));
+    return out;
+  }
+  const HEAD = ["adm_0_name", "ISO_A0", "od_region", "Year", "month", "dengue_total_scaled", "dengue_lwr_scaled", "dengue_upr_scaled", "type"];
+  function toCSV(rows) {
+    const q = v => /[",\n]/.test(String(v)) ? `"${String(v).replace(/"/g, '""')}"` : String(v);
+    return [HEAD.join(","), ...rows.map(([c, r]) => [c.name, c.iso, c.region, r.y, r.m, r.e, r.l, r.u, TYPE_OUT[r.f]].map(q).join(","))].join("\n");
+  }
+  let dt = null;
+  function preview() {
+    const rows = filtered();
+    if (!rows) { $("xMsg").textContent = "Select a region first."; return; }
+    $("xMsg").textContent = `${rows.length.toLocaleString("en-GB")} rows match.`;
+    const empty = $("xPreviewEmpty");
+    if (!rows.length) {
+      empty.innerHTML = "No data match your filters.";
+      empty.hidden = false; $("xTable").hidden = true; if (dt) jQuery("#xTable_wrapper").hide();
+      showChartFor([]); return;
+    }
+    empty.hidden = true; $("xTable").hidden = false; if (dt) jQuery("#xTable_wrapper").show();
+    showChartFor([...new Set(rows.map(([c]) => c.iso))], $("xFrom").value || "1990-01-01", $("xTo").value || "2024-12-31");
+    const data = rows.map(([c, r]) => [c.name, c.region, r.y, r.m, fmt(r.e), fmt(r.l), fmt(r.u), TYPE_OUT[r.f].replace("_", " ")]);
+    if (window.jQuery && jQuery.fn.DataTable) {
+      if (dt) { dt.clear().rows.add(data).draw(); return; }
+      dt = jQuery("#xTable").DataTable({data, pageLength: 10, deferRender: true,
+        columns: ["Country", "Region", "Year", "Month", "Cases", "Lower", "Upper", "Type"].map(t => ({title: t}))});
+    } else {
+      const esc = v => String(v).replace(/[&<>"']/g, ch => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[ch]));
+      $("xTable").innerHTML = "<thead><tr><th>Country</th><th>Region</th><th>Year</th><th>Month</th><th>Cases</th><th>Lower</th><th>Upper</th><th>Type</th></tr></thead><tbody>" +
+        data.slice(0, 20).map(r => "<tr>" + r.map(v => `<td>${esc(v)}</td>`).join("") + "</tr>").join("") + "</tbody>";
+    }
+  }
+  if (hasS2) {
+    jQuery("#xCountry").select2({placeholder: "Select countries", width: "100%"});
+    jQuery("#xRegion").on("change", fillXCountries);
+  } else {
+    $("xRegion").addEventListener("change", fillXCountries);
+  }
+  $("xPreview").addEventListener("click", preview);
+  // In the shared draft the viewer's "downloads" service saves the file; on the
+  // real website a normal browser download is used.
+  let saver = null;
+  if (window.claude && typeof window.claude.use === "function") window.claude.use("downloads").then(d => { saver = d; }).catch(() => {});
+  const FNAME = "opendengue_gap_filled_filtered.csv";
+  $("xDownload").addEventListener("click", () => {
+    const rows = filtered();
+    if (!rows) { $("xMsg").textContent = "Select a region first."; return; }
+    const n = rows.length.toLocaleString("en-GB"), csv = toCSV(rows);
+    if (saver) {
+      saver.save({filename: FNAME, data: new Blob([csv], {type: "text/csv"})}).then(
+        () => { $("xMsg").textContent = `Saved ${n} rows as ${FNAME}.`; },
+        err => {
+          const c = err && err.code;
+          $("xMsg").textContent = c === "declined" ? "Download cancelled." :
+            c === "rate_limited" ? "A download prompt is already open. Try again in a moment." :
+            "Downloads are not available in this view.";
+        });
+      return;
+    }
+    try {
+      const url = URL.createObjectURL(new Blob([csv], {type: "text/csv"}));
+      const a = document.createElement("a"); a.href = url; a.download = FNAME; document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 2000);
+      $("xMsg").textContent = `Download started: ${n} rows.`;
+    } catch (e) { $("xMsg").textContent = "Downloads are not available in this view."; }
+  });
+
+  function load() {
+    fetch("assets/imputed_monthly.csv").then(async res => {
+      const reader = res.body.getReader(); const chunks = []; let got = 0;
+      for (;;) { const {done, value} = await reader.read(); if (done) break; chunks.push(value); got += value.length; $("status").textContent = `Loading data… ${(got / 1e6).toFixed(1)} MB`; }
+      const text = new TextDecoder().decode(await new Blob(chunks).arrayBuffer());
+      const rows = parseCSV(text); rows.shift();
+      const meta = new Map();
+      for (const r of rows) {
+        if (r.length < 9) continue;
+        const [iso, name, region, y, m, e, l, u, f] = r;
+        if (!byIso.has(iso)) { byIso.set(iso, []); meta.set(iso, {iso, name, region}); }
+        byIso.get(iso).push({y: +y, m: +m, e: +e, l: +l, u: +u, f});
+      }
+      byIso.forEach(d => d.sort((a, b) => a.y - b.y || a.m - b.m));
+      countries = [...meta.values()].sort((a, b) => a.name.localeCompare(b.name));
+      const REGION_ORDER = ["North & Central America", "Europe, Middle East & North Africa", "East & Southeast Asia", "Caribbean", "South Asia", "Pacific Islands", "South America", "Sub-Saharan Africa"];
+      const present = new Set(countries.map(c => c.region));
+      [...REGION_ORDER.filter(r => present.has(r)), ...[...present].filter(r => !REGION_ORDER.includes(r)).sort()].forEach(r => { $("xRegion").add(new Option(r, r)); });
+      fillXCountries(); $("status").remove();
+    }).catch(() => { $("xMsg").textContent = "The data file could not be loaded. Reload the page to try again."; });
+  }
+
+  $("showBand").addEventListener("change", drawChart);
+  matchMedia("(prefers-color-scheme: dark)").addEventListener("change", drawAll);
+  const themeObs = new MutationObserver(drawAll); themeObs.observe(document.documentElement, {attributes: true, attributeFilter: ["data-theme"]});
+  if (window.Plotly) load(); else $("status").textContent = "The chart library could not be loaded.";
+}
+</script>
+```

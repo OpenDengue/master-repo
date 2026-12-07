@@ -27,7 +27,11 @@ website:
       - text: "Home"
         href: index.qmd
       - text: "Data"
-        href: data.qmd
+        menu:
+          - text: "Data (raw data)"
+            href: data.qmd
+          - text: "Data (gap-filled)"
+            href: data_imputed.qmd
       - text: "Project"
         href: project.qmd
       - text: "Methods"

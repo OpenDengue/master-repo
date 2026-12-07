@@ -1,5 +1,5 @@
 ---
-title: "Data Explorer"
+title: "OpenDengue raw data"
 format:
   html:
     self-contained: false
@@ -30,12 +30,14 @@ resources:
   <label for="regionSelect">Region</label>
   <select id="regionSelect" class="form-control">
     <option value="" disabled selected>Select</option>
-    <option value="PAHO">Pan-American Region</option>
-    <option value="SEARO">South-East Asia Region</option>
-    <option value="WPRO">Western Pacific Region</option>
-    <option value="AFRO">African Region</option>
-    <option value="EMRO">Eastern Mediterranean Region</option>
-    <option value="EURO">European Region</option>
+    <option value="North & Central America">North & Central America</option>
+    <option value="Europe, Middle East & North Africa">Europe, Middle East & North Africa</option>
+    <option value="East & Southeast Asia">East & Southeast Asia</option>
+    <option value="Caribbean">Caribbean</option>
+    <option value="South Asia">South Asia</option>
+    <option value="Pacific Islands">Pacific Islands</option>
+    <option value="South America">South America</option>
+    <option value="Sub-Saharan Africa">Sub-Saharan Africa</option>
   </select>
 </div>
 
@@ -79,12 +81,14 @@ resources:
 
 #### Preview Table
 
+<p id="previewEmpty" class="empty-state">Select data above and click <b>Preview Filtered Data</b>.</p>
 <table id="previewTable" class="display" style="width:100%"></table>
 
 #### Data Visualisations
-<div id="plot-weekly" style="width:100%;height:300px; margin-top: 30px;"></div>
-<div id="plot-monthly" style="width:100%;height:300px; margin-top: 30px;"></div>
-<div id="plot-yearly" style="width:100%;height:300px; margin-top: 30px;"></div>
+<p id="plotsEmpty" class="empty-state">Select data above and click <b>Preview Filtered Data</b>.</p>
+<div id="plot-weekly" style="width:100%;height:300px; margin-top: 30px;" hidden></div>
+<div id="plot-monthly" style="width:100%;height:300px; margin-top: 30px;" hidden></div>
+<div id="plot-yearly" style="width:100%;height:300px; margin-top: 30px;" hidden></div>
 
 
 ```{=html}
@@ -154,9 +158,11 @@ download_link(
 
 The preferred citation for OpenDengue is the citation of our [research paper](https://doi.org/10.1038/s41597-024-03120-7) in addition to the Figshare repository link to the specific version of the dataset used:
 
+::: {.citation-box}
 "Clarke J, Lim A, Gupte P, Pigott DM, van Panhuis WG, Brady OJ. A global dataset of publicly available dengue case count data. Sci Data. 2024 Mar 14;11(1):296."
 
 "Clarke J, Lim A, Gupte P, Pigott DM, van Panhuis WG, Brady OJ. OpenDengue: data from the OpenDengue database. Version [1.3.1]. figshare; 2026. Available from:  https://doi.org/10.6084/m9.figshare.24259573."
+:::
 
 
 
