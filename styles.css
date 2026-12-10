@@ -128,13 +128,34 @@ img.no-shadow {
     transform: translateY(0); /* "Press down" effect */
 }
 
+/* Full-data download buttons: one column of equal-width buttons with small, even gaps.
+   The R and Markdown wrappers around each button are flattened so the links line up. */
+#global-download-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 460px;
+  margin: 12px 0 8px;
+}
+#global-download-buttons .cell,
+#global-download-buttons .cell-output-display,
+#global-download-buttons p {
+  display: contents;
+}
+#global-download-buttons a {
+  display: block;
+}
 #global-download-buttons .btn {
-  font-size: 1rem !important;
-  padding: 0.25rem 0.5rem !important;
-  min-width: 120px !important;
-  height: auto !important;
-  line-height: 1.2 !important;
-  background-color: #06365d; /* Your primary brand green for buttons */
+  width: 100%;
+  margin: 0;
+  height: auto;
+  padding: 10px 16px;
+  border: 0;
+  text-align: left;
+  font-family: "Open Sans", sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  background-color: #065D10; /* brand green, same as the other buttons */
 }
 
 
@@ -371,4 +392,20 @@ body .select2-results__option {
 body .select2-container--default .select2-search--inline .select2-search__field {
   margin-top: 4px;
   height: 26px;
+}
+
+/* Raw data explorer: the filtered download is the main action (filled green);
+   preview is an outline button in the same green */
+#quarto-document-content #filterBtn {
+  background-color: #fff;
+  color: #065D10;
+  border: 1.5px solid #065D10;
+}
+#quarto-document-content #filterBtn:hover {
+  background-color: #e7f1e8;
+}
+#quarto-document-content #downloadBtn {
+  background-color: #065D10;
+  color: #fff;
+  font-weight: 700;
 }

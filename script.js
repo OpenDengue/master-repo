@@ -2,7 +2,7 @@
 // the site reads its own files).
 const baseUrl = "assets/";
 // Release whose regional files the explorer reads (scripts/resources.R names them)
-const RELEASE_FILE = "V1_3_1";
+const RELEASE_FILE = "V1_4";
 
 let metadata = [];
 let allData = [];

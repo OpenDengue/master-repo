@@ -24,7 +24,7 @@ require(lubridate)
 pacman::p_load("dplyr", "tidyr", "tidyverse", "knitr")
 ```
 
-<div class="od-announce"><span class="od-new">New</span> OpenDengue V1.4 is now available, with <a href="data.html">raw data</a> up to 2025. We have also added a new type of data, <a href="data_imputed.html">gap-filled monthly estimates</a> for 143 countries between 1990 and 2024.</div>
+<div class="od-announce"><span class="od-new">New</span> OpenDengue V1.4 is now available, with <a href="data.html">raw data</a> up to 2025. We have also added new <a href="data_imputed.html">gap-filled data</a> for 143 countries between 1990 and 2024.</div>
 
 <div id="globalCoverageMap" style="width: 100%; height: 500px; margin-top: 10px; margin-bottom: 30px; background-color: transparent;"></div>
 <script>
@@ -286,10 +286,12 @@ const nameToIsoMap = {
 
 ## Access the data
 
-OpenDengue provides two types of data.
+OpenDengue provides two types of data:
 
-- **[Raw data](data.html)** are dengue case counts collected from publicly available sources and standardised, with no modelling.
-- **[Gap-filled data](data_imputed.html)** are modelled estimates of dengue cases for every month in every country from 1990 to 2024, built from the raw data.
+| Data | What it is | Use it for |
+|---|---|---|
+| **[Raw data](data.html)** (latest version; currently V1.4) | Dengue case counts from publicly available sources, standardised with no modelling | Values as reported and traceable to the source, weekly or sub-national data, or values for 2025 or before 1990 |
+| **[Gap-filled data](data_imputed.html)** | Reported monthly cases plus model estimates for the missing months, for 143 countries from 1990 to 2024 | A complete monthly series for each country with no missing data |
 
 ### Suggested citation
 
@@ -298,15 +300,15 @@ Please cite the research paper and the repository version of the data you use.
 ::: {.citation-box}
 **Raw data**
 
-"Clarke J, Lim A, Gupte P, Pigott DM, van Panhuis WG, Brady OJ. A global dataset of publicly available dengue case count data. Sci Data. 2024 Mar 14;11(1):296."
+"Clarke J, Lim A, Gupte P, Pigott DM, van Panhuis WG, Brady OJ. [A global dataset of publicly available dengue case count data](https://doi.org/10.1038/s41597-024-03120-7). Sci Data. 2024 Mar 14;11(1):296."
 
-"Clarke J, Lim A, Gupte P, Pigott DM, van Panhuis WG, Brady OJ. OpenDengue: data from the OpenDengue database. Version [1.3.1]. figshare; 2026. Available from:  https://doi.org/10.6084/m9.figshare.24259573."
+"Clarke J, Lim A, Gupte P, Pigott DM, van Panhuis WG, Brady OJ. OpenDengue: data from the OpenDengue database. Version [1.4]. figshare; 2026. Available from: <https://doi.org/10.6084/m9.figshare.24259573>."
 
 **Gap-filled data**
 
-"<span class="ph">Authors. Title of the gap-filling paper. Journal. Year.</span>"
+"Lim, A., Joshi, K., Lakshminarayanan, P. et al. Rapid global growth and intensification of dengue since 1990. Nature (2026). <https://doi.org/10.1038/s41586-026-11419-1>"
 
-"<span class="ph">Authors. OpenDengue gap-filled data. Version [1.0]. Zenodo; Year. Available from: DOI.</span>"
+"Lim A, Joshi K, Lakshminarayanan P, Susong KM, Clarke J, Poongavanan J, Quandelacy T, Cousin E, Tegally H, Lim JT, Mosser J, Johansson M, Hay S, Brady O. Data and code for \"Rapid global growth and intensification of dengue since 1990\". Version [1.0.1]. Zenodo; 2026. Available from: <https://doi.org/10.5281/zenodo.23973357>."
 :::
 
 
@@ -316,7 +318,7 @@ Please cite the research paper and the repository version of the data you use.
 <br>
 The OpenDengue project aims to build and maintain a database of dengue case counts for every dengue-affected country worldwide since 1990 or earlier. We collate data from a range of publicly available sources including ministry of health websites, peer-reviewed publications and other disease databases. Learn more about the [project](https://opendengue.org/project.html) or our [methods](https://opendengue.org/overview.html).
 
-The database will continue to be developed over the coming years in different versions. The current release (Version 1.3) adds case definitions as well as addressing some double case counting bugs. We are currently finalising a manuscript that details all the work done on OpenDengue so far. Future versions will add disaggregate dengue case counts by severity, method of confirmation, age and serotype where such data are available.
+The database will continue to be developed over the coming years in different versions. The current release (Version 1.4) adds data for 2025 and more data from regions that were under-represented in earlier versions, such as Africa and the Middle East. Future versions will add disaggregate dengue case counts by severity, method of confirmation, age and serotype where such data are available.
 
 We are continually adding new data to the OpenDengue repository. If you are aware of publicly available data that we have not yet found, please [contribute](https://opendengue.org/contribute.html) or [get in touch](mailto:contribute@opendengue.org).
 
@@ -360,6 +362,12 @@ OpenDengue draws together and standardises data from multiple sources that enabl
 #cov .lg{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:#fff;border-radius:6px;padding:3px 9px;cursor:pointer;user-select:none;transition:opacity .2s}
 #cov .lg i{width:14px;height:14px;border-radius:3px;display:inline-block}
 #cov .lg.off{opacity:.35}
+#cov .lg.on{border-color:#1f2933;box-shadow:0 0 0 1px #1f2933;font-weight:700}
+/* when one level is picked in the legend, fade the rest further and show the two palest levels
+   (no data, and yearly or admin0) in a stronger shade so they stand out */
+#cov[data-only] .dim{opacity:.06}
+#cov[data-only="0"] .cell[data-l="0"],#cov[data-only="0"] .sbar span[data-l="0"]{background:#8a96a3 !important}
+#cov[data-only="1"] .cell[data-l="1"],#cov[data-only="1"] .sbar span[data-l="1"]{background:var(--hl1) !important}
 #cov .cov-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 14px 10px}
 #cov .cov-card + .cov-card{margin-top:14px}
 #cov .cov-card h3{font:700 15px "Open Sans",sans-serif;margin:0 0 8px;display:flex;flex-wrap:wrap;gap:4px 12px;justify-content:space-between;align-items:baseline;color:#333}
@@ -377,7 +385,9 @@ OpenDengue draws together and standardises data from multiple sources that enabl
 #cov .cell{margin:1px;border-radius:2px;transition:opacity .2s}
 #cov .cell:hover{box-shadow:inset 0 0 0 1.5px #1f2933}
 #cov .dim{opacity:.12}
-#cov .row-anim{animation:covFade .35s ease both}
+/* "backwards" so the row fade-in does not keep holding opacity at 1 after it ends:
+   holding it would cancel the faded look of cells hidden with the legend filter */
+#cov .row-anim{animation:covFade .35s ease backwards}
 @keyframes covFade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
 #cov .ctybar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 10px}
 #cov .ctybar input{flex:1;min-width:200px;font:14px "Open Sans",sans-serif;padding:7px 10px;border:1px solid var(--line);border-radius:8px}
@@ -463,7 +473,7 @@ OpenDengue draws together and standardises data from multiple sources that enabl
     const items = [{l: 0, n: "No data"}, ...L.levels.map((n, i) => ({l: i + 1, n}))];
     const el = $("covLegend");
     el.innerHTML = `<span>Best ${L.label} resolution:</span>` + items.map(it =>
-      `<span class="lg${st.hidden.has(it.l) ? " off" : ""}" data-l="${it.l}"><i style="background:${colorOf(it.l)}"></i>${it.n}</span>`).join("");
+      `<span class="lg${st.hidden.has(it.l) ? " off" : st.hidden.size ? " on" : ""}" data-l="${it.l}"><i style="background:${colorOf(it.l)}"></i>${it.n}</span>`).join("");
     el.onclick = e => {
       const b = e.target.closest(".lg"); if (!b) return;
       const l = +b.dataset.l;
@@ -474,6 +484,9 @@ OpenDengue draws together and standardises data from multiple sources that enabl
   }
   function applyDim() {
     root.querySelectorAll(".cell[data-l], .sbar span[data-l]").forEach(c => c.classList.toggle("dim", st.hidden.has(+c.dataset.l)));
+    const shown = [0, 1, 2, 3].filter(l => !st.hidden.has(l));
+    if (st.hidden.size && shown.length === 1) root.dataset.only = shown[0]; else delete root.dataset.only;
+    root.style.setProperty("--hl1", st.res === "T" ? "#a6d6cd" : "#cbbdea");
   }
 
   // Summary of the chosen region. Countries and the weekly/monthly share use all years in the file;
@@ -561,7 +574,7 @@ OpenDengue draws together and standardises data from multiple sources that enabl
       names.forEach((n, i) => {
         const d = Math.min(i * 15, 600);
         const c = [0, 0, 0, 0]; YEARS.forEach(y => c[lvlAt(n, y)]++);
-        const spans = [3, 2, 1].map(l => `<span data-l="${l}" style="width:${(100 * c[l] / YEARS.length).toFixed(2)}%;background:${colorOf(l)}"></span>`).join("");
+        const spans = [3, 2, 1, 0].map(l => `<span data-l="${l}" style="width:${(100 * c[l] / YEARS.length).toFixed(2)}%;background:${colorOf(l)}"></span>`).join("");
         const L = LV[st.res].levels;
         const tipTxt = `<b>${esc(n)}</b><br>${L[2]}: ${c[3]} yrs<br>${L[1]}: ${c[2]} yrs<br>${L[0]}: ${c[1]} yrs<br>No data: ${c[0]} yrs`;
         h += `<div class="brow row-anim" style="animation-delay:${d}ms">

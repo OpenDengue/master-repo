@@ -33,11 +33,14 @@ format:
 /* page identity: a note box at the top and slate blue accents (buttons, section headings) */
 .gf-banner{background:var(--accent-soft);border:1px solid #c9d7e1;border-radius:8px;padding:12px 16px;margin:0 0 20px;color:#2e4f66;font-size:15px}
 .gf-banner a{color:var(--accent);font-weight:600}
-/* the two full-data download buttons sit on separate rows */
-#global-download-buttons a{display:block;width:fit-content}
-#global-download-buttons .btn{margin-top:8px}
+/* the filtered download is the main action: filled button; preview is an outline button in the same colour */
+#quarto-document-content #xPreview{background-color:#fff;color:var(--accent);border:1.5px solid var(--accent)}
+#quarto-document-content #xPreview:hover{background-color:var(--accent-soft)}
+#quarto-document-content #xDownload{font-weight:700}
 #quarto-document-content .btn,#global-download-buttons .btn{background-color:var(--accent)}
 #quarto-document-content .btn:hover,#global-download-buttons .btn:hover{background-color:var(--accent-dark)}
+/* the two full-data buttons are only as wide as the longer label */
+#global-download-buttons{width:fit-content;max-width:100%}
 #quarto-document-content h3{border-bottom:2px solid var(--accent);padding-bottom:4px}
 </style>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
@@ -45,9 +48,9 @@ format:
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/datatables.net-dt@1.13.8/css/jquery.dataTables.min.css">
 ```
 
-<div class="gf-banner">You are viewing the <b>gap-filled data</b>, which are modelled. For raw data, see <a href="data.html">Data (raw data)</a>.</div>
+<div class="gf-banner">You are viewing the <b>gap-filled data</b>. For raw data, see <a href="data.html">Data (raw data)</a>.</div>
 
-The gap-filled data keep the reported monthly cases from the raw data and use models to estimate the missing months, with a 95% interval for each estimate. Together they give a complete monthly series for 143 countries from 1990 to 2024. Reported data are often missing for some months or years, or are only available as annual totals. We use a range of imputation and disaggregation models to fill these gaps.
+The gap-filled data keep the reported monthly cases from the raw data (Temporal extract V1.3.1) and use models to estimate the missing months, with a 95% interval for each estimate. Together they give a complete monthly series for 143 countries from 1990 to 2024. Reported data are often missing for some months or years, or are only available as annual totals. We use a range of imputation and disaggregation models to fill these gaps.
 
 ::: {.form-section}
 
@@ -71,7 +74,7 @@ The gap-filled data keep the reported monthly cases from the raw data and use mo
 </div>
 
 <button id="xPreview" class="btn btn-primary mt-2">Preview Filtered Data</button>
-<button id="xDownload" class="btn btn-success mt-2">Download Filtered CSV</button>
+<button id="xDownload" class="btn btn-success mt-2"><i class="fa fa-download"></i> Download Filtered CSV</button>
 <p id="xMsg">Select a region. With no country selected, all countries in the region are included.</p>
 
 :::
@@ -89,7 +92,7 @@ The gap-filled data keep the reported monthly cases from the raw data and use mo
 <div id="chartTabs" class="tabs" role="tablist" aria-label="Country shown in the chart"></div>
 <label class="chk" for="showBand"><input type="checkbox" id="showBand" checked>Show 95% interval</label>
 </div>
-<div class="key" aria-hidden="true"><span><i class="ln" style="background:var(--est)"></i>Estimate (dengue_total_scaled)</span><span><i style="background:var(--band)"></i>95% interval</span></div>
+<div class="key" aria-hidden="true"><span><i class="ln" style="background:var(--est)"></i>Monthly cases (dengue_total_scaled)</span><span><i style="background:var(--band)"></i>95% interval</span></div>
 <div class="fig"><div id="chart" role="img" aria-label="Monthly dengue cases with 95% interval"></div><div class="status" id="status">Loading data…</div></div>
 <div class="key key-strip" aria-hidden="true"><span><i style="background:#dde2e6"></i>Raw reported</span><span><i style="background:#f47230"></i>Imputed</span><span><i style="background:#257de0"></i>Disaggregated</span><span><i style="background:#f2a600"></i>Assumed zero</span></div>
 </div>
@@ -99,18 +102,18 @@ The gap-filled data keep the reported monthly cases from the raw data and use mo
 Download the full gap-filled data or visit the [OpenDengue gap-filling repository](https://github.com/ahyoung-lim/OD_gap_filling_public).
 
 <div id="global-download-buttons">
-<a href="https://raw.githubusercontent.com/ahyoung-lim/OD_gap_filling_public/main/runs/mi_full/mi50/opendengue_gap_filled_MI.csv"><button class="btn btn-info"><i class="fa fa-save"></i> Download monthly cases for all countries</button></a>
-<a href="https://raw.githubusercontent.com/ahyoung-lim/OD_gap_filling_public/main/runs/mi_full/descriptive_summary/country_year_totals_MI.csv"><button class="btn btn-info"><i class="fa fa-save"></i> Download yearly totals for all countries</button></a>
+<a href="https://raw.githubusercontent.com/ahyoung-lim/OD_gap_filling_public/main/runs/mi_full/mi50/opendengue_gap_filled_MI.csv"><button class="btn btn-info"><i class="fa fa-download"></i> Download monthly cases for all countries</button></a>
+<a href="https://raw.githubusercontent.com/ahyoung-lim/OD_gap_filling_public/main/runs/mi_full/descriptive_summary/country_year_totals_MI.csv"><button class="btn btn-info"><i class="fa fa-download"></i> Download yearly totals for all countries</button></a>
 </div>
 
 ### Suggested citation
 
-The preferred citation for the OpenDengue gap-filled data is the citation of the associated <span class="ph">research paper (link to be added)</span> in addition to the repository link to the version of the data used:
+The preferred citation for the OpenDengue gap-filled data is the citation of the associated [research paper](https://doi.org/10.1038/s41586-026-11419-1) in addition to the repository link to the version of the data used:
 
 ::: {.citation-box}
-"<span class="ph">Authors. Title of the gap-filling paper. Journal. Year.</span>"
+"Lim, A., Joshi, K., Lakshminarayanan, P. et al. Rapid global growth and intensification of dengue since 1990. Nature (2026). <https://doi.org/10.1038/s41586-026-11419-1>"
 
-"<span class="ph">Authors. OpenDengue gap-filled data. Version [1.0]. Zenodo; Year. Available from: DOI.</span>"
+"Lim A, Joshi K, Lakshminarayanan P, Susong KM, Clarke J, Poongavanan J, Quandelacy T, Cousin E, Tegally H, Lim JT, Mosser J, Johansson M, Hay S, Brady O. Data and code for \"Rapid global growth and intensification of dengue since 1990\". Version [1.0.1]. Zenodo; 2026. Available from: <https://doi.org/10.5281/zenodo.23973357>."
 :::
 
 ### Data definitions
@@ -217,7 +220,7 @@ The preferred citation for the OpenDengue gap-filled data is the citation of the
       }
     }
     traces.push({x, y: d.map(r => r.e), type: "scatter", mode: "lines", line: {color: col("--est"), width: 2}, customdata: hover,
-      hovertemplate: "<b>%{customdata[0]}</b><br>Estimate: %{customdata[1]}%{customdata[2]}<br>%{customdata[3]}<extra></extra>"});
+      hovertemplate: "<b>%{customdata[0]}</b><br>Cases: %{customdata[1]}%{customdata[2]}<br>%{customdata[3]}<extra></extra>"});
     [["imp", "--c-imp"], ["dis", "--c-dis"], ["raw", "--c-raw"], ["zero", "--c-zero"]].forEach(([k, v]) => {
       const idx = d.map((r, i) => cat(r.f) === k ? i : -1).filter(i => i >= 0);
       if (idx.length) traces.push({x: idx.map(i => x[i]), y: idx.map(() => 1), yaxis: "y2", type: "bar", width: 31 * 86400000, marker: {color: col(v)}, hoverinfo: "skip"});
