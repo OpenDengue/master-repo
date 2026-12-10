@@ -1,4 +1,8 @@
-const baseUrl = "https://opendengue.org/assets/";
+// Data files sit in assets/ next to this page (relative, so a preview copy of
+// the site reads its own files).
+const baseUrl = "assets/";
+// Release whose regional files the explorer reads (scripts/resources.R names them)
+const RELEASE_FILE = "V1_4";
 
 let metadata = [];
 let allData = [];
@@ -60,8 +64,15 @@ function updateCountryOptionsFromMetadata(region) {
   }
 }
 
+// Regions are OD regions. The file name uses the region name with every run of
+// non-letters replaced by "_", as in scripts/resources.R
+// (for example "North & Central America" -> "North_Central_America").
+function regionFileName(region) {
+  return region.replace(/[^A-Za-z]+/g, "_").replace(/^_|_$/g, "");
+}
+
 function getZipFileName(dataType, region) {
-  return `${dataType}_extract_${region}_V1_3.zip`;
+  return `${dataType}_extract_${regionFileName(region)}_${RELEASE_FILE}.zip`;
 }
 
 function convertToCSV(data) {
@@ -136,10 +147,40 @@ function filterData(data, countries, startDate, endDate) {
   });
 }
 
+// Message shown in place of the preview table or the charts when they have no data yet
+function setEmptyState(id, show, html) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  if (html) el.innerHTML = html;
+  el.hidden = !show;
+}
+
+// Back to the start: no table, no charts, the first hint messages
+let previewHint = null, plotsHint = null;
+function resetPreview() {
+  if ($.fn.dataTable.isDataTable('#previewTable')) {
+    $('#previewTable').DataTable().clear().destroy();
+    $('#previewTable').empty();
+  }
+  const pe = document.getElementById('previewEmpty'), ce = document.getElementById('plotsEmpty');
+  if (pe && previewHint === null) previewHint = pe.innerHTML;
+  if (ce && plotsHint === null) plotsHint = ce.innerHTML;
+  setEmptyState('previewEmpty', true, previewHint);
+  ['plot-weekly', 'plot-monthly', 'plot-yearly'].forEach(id => { const el = document.getElementById(id); if (el) el.hidden = true; });
+  setEmptyState('plotsEmpty', true, plotsHint);
+}
+
 function renderPreviewTable(data) {
   if ($.fn.dataTable.isDataTable('#previewTable')) {
     $('#previewTable').DataTable().clear().destroy();
+    $('#previewTable').empty();
   }
+
+  if (!data.length) {
+    setEmptyState('previewEmpty', true, 'No data match your filters.');
+    return;
+  }
+  setEmptyState('previewEmpty', false);
 
   $('#previewTable').DataTable({
     data,
@@ -279,13 +320,24 @@ function renderBarPlot(divId, title, plotData) {
 }
 
 function updatePlots(filteredData) {
-  ['plot-weekly', 'plot-monthly', 'plot-yearly'].forEach(id => {
+  const ids = ['plot-weekly', 'plot-monthly', 'plot-yearly'];
+  if (!filteredData.length) {
+    ids.forEach(id => { document.getElementById(id).hidden = true; });
+    setEmptyState('plotsEmpty', true, 'No data to chart for these filters.');
+    return;
+  }
+  setEmptyState('plotsEmpty', false);
+  // show the chart areas before drawing, so the charts get their full width
+  ids.forEach(id => { document.getElementById(id).hidden = false; });
+  ids.forEach(id => {
     const plotData = preparePlotData(filteredData, id.split('-')[1]);
     renderBarPlot(id, `${id.split('-')[1].charAt(0).toUpperCase()}${id.split('-')[1].slice(1)} resolution`, plotData);
   });
 }
 
 document.addEventListener("DOMContentLoaded", async () => {
+  previewHint = (document.getElementById('previewEmpty') || {}).innerHTML || null;
+  plotsHint = (document.getElementById('plotsEmpty') || {}).innerHTML || null;
   await loadMetadata();
 
   const dataTypeSelect = document.getElementById("dataTypeSelect");
@@ -302,15 +354,13 @@ document.addEventListener("DOMContentLoaded", async () => {
     updateCountryOptionsFromMetadata(selectedRegion);
     startDateInput.value = endDateInput.value = "";
     allData = filteredPreview = [];
-    renderPreviewTable([]);
-    updatePlots([]);
+    resetPreview();
   });
 
   dataTypeSelect.addEventListener("change", () => {
     selectedDataType = dataTypeSelect.value;
     allData = filteredPreview = [];
-    renderPreviewTable([]);
-    updatePlots([]);
+    resetPreview();
   });
 
   $('#countrySelect').on('change', () => {
@@ -371,9 +421,6 @@ document.addEventListener("DOMContentLoaded", async () => {
     }
 
     filteredPreview = filterData(allData, selectedCountries, startDate, endDate);
-    if (!filteredPreview.length) {
-      alert("No data matches your filter criteria.");
-    }
 
     renderPreviewTable(filteredPreview);
     updatePlots(filteredPreview);
@@ -383,7 +430,7 @@ document.addEventListener("DOMContentLoaded", async () => {
         alert("No data to download.");
         return false;
       }
-      const filename = `filtered_data_${selectedRegion}_${Date.now()}.csv`;
+      const filename = `filtered_data_${regionFileName(selectedRegion)}_${Date.now()}.csv`;
       downloadCSV(convertToCSV(filteredPreview), filename);
       return false;
     };

@@ -1,2765 +1,3005 @@
 [
   {
     "adm_0_name": "AFGHANISTAN",
-    "region": "EMRO",
+    "region": "South Asia",
     "dataType": "National",
-    "start_date": "2021-09-05",
-    "end_date": "2025-03-31"
+    "start_date": "2019-01-01",
+    "end_date": "2026-09-30"
   },
   {
     "adm_0_name": "AMERICAN SAMOA",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "National",
     "start_date": "1955-01-01",
     "end_date": "2024-12-28"
   },
   {
     "adm_0_name": "ANGOLA",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "National",
-    "start_date": "2024-01-01",
-    "end_date": "2025-02-28"
+    "start_date": "2013-01-01",
+    "end_date": "2026-06-30"
   },
   {
     "adm_0_name": "ANGUILLA",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "National",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "ANTIGUA AND BARBUDA",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "National",
     "start_date": "1960-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "ARGENTINA",
-    "region": "PAHO",
+    "region": "South America",
     "dataType": "National",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "ARUBA",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "National",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-28"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "AUSTRALIA",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "National",
     "start_date": "1979-01-01",
-    "end_date": "2025-04-30"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "BAHAMAS",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "National",
     "start_date": "1960-01-01",
     "end_date": "2024-12-28"
   },
   {
     "adm_0_name": "BANGLADESH",
-    "region": "SEARO",
+    "region": "South Asia",
     "dataType": "National",
     "start_date": "1980-01-01",
-    "end_date": "2025-03-31"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "BARBADOS",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "National",
     "start_date": "1977-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "BELIZE",
-    "region": "PAHO",
+    "region": "North & Central America",
     "dataType": "National",
     "start_date": "1978-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "BENIN",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "National",
-    "start_date": "2024-01-01",
-    "end_date": "2025-03-31"
+    "start_date": "2019-01-01",
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "BERMUDA",
-    "region": "PAHO",
+    "region": "Caribbean",
+    "dataType": "National",
+    "start_date": "1980-01-01",
+    "end_date": "2026-01-03"
+  },
+  {
+    "adm_0_name": "BHUTAN",
+    "region": "South Asia",
+    "dataType": "National",
+    "start_date": "1985-01-01",
+    "end_date": "2026-10-31"
+  },
+  {
+    "adm_0_name": "BOLIVIA",
+    "region": "South America",
+    "dataType": "National",
+    "start_date": "1980-01-01",
+    "end_date": "2026-01-03"
+  },
+  {
+    "adm_0_name": "BONAIRE, SAINT EUSTATIUS AND SABA",
+    "region": "Caribbean",
     "dataType": "National",
     "start_date": "1980-01-01",
     "end_date": "2024-12-28"
   },
   {
-    "adm_0_name": "BHUTAN",
-    "region": "SEARO",
-    "dataType": "National",
-    "start_date": "1985-01-01",
-    "end_date": "2024-10-31"
-  },
-  {
-    "adm_0_name": "BOLIVIA",
-    "region": "PAHO",
-    "dataType": "National",
-    "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
-  },
-  {
-    "adm_0_name": "BONAIRE, SAINT EUSTATIUS AND SABA",
-    "region": "PAHO",
-    "dataType": "National",
-    "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
-  },
-  {
     "adm_0_name": "BRAZIL",
-    "region": "PAHO",
+    "region": "South America",
     "dataType": "National",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "BRUNEI DARUSSALAM",
-    "region": "WPRO",
+    "region": "East & Southeast Asia",
     "dataType": "National",
-    "start_date": "1995-01-01",
+    "start_date": "1994-01-01",
     "end_date": "2017-12-31"
   },
   {
     "adm_0_name": "BURKINA FASO",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "National",
-    "start_date": "2024-01-01",
-    "end_date": "2025-03-31"
+    "start_date": "2015-01-01",
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "CABO VERDE",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "National",
-    "start_date": "2023-11-01",
-    "end_date": "2025-03-31"
+    "start_date": "2009-01-01",
+    "end_date": "2026-07-31"
   },
   {
     "adm_0_name": "CAMBODIA",
-    "region": "WPRO",
+    "region": "East & Southeast Asia",
     "dataType": "National",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "CAMEROON",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "National",
-    "start_date": "2024-01-01",
-    "end_date": "2025-03-31"
-  },
-  {
-    "adm_0_name": "CANADA",
-    "dataType": "National",
-    "start_date": "1980-01-01",
-    "end_date": "2024-12-28"
+    "start_date": "2015-01-01",
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "CAYMAN ISLANDS",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "National",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "CENTRAL AFRICAN REPUBLIC",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "National",
     "start_date": "2024-01-01",
-    "end_date": "2024-09-30"
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "CHAD",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "National",
-    "start_date": "2024-01-01",
-    "end_date": "2025-03-31"
+    "start_date": "2023-01-01",
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "CHILE",
-    "region": "PAHO",
+    "region": "South America",
     "dataType": "National",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-28"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "CHINA",
-    "region": "WPRO",
+    "region": "East & Southeast Asia",
     "dataType": "National",
     "start_date": "1979-01-01",
-    "end_date": "2025-02-28"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "COLOMBIA",
-    "region": "PAHO",
+    "region": "South America",
     "dataType": "National",
     "start_date": "1960-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
+  },
+  {
+    "adm_0_name": "COMOROS",
+    "region": "Sub-Saharan Africa",
+    "dataType": "National",
+    "start_date": "1993-01-01",
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "COOK ISLANDS",
-    "region": "WPRO",
+    "region": "Pacific Islands",
+    "dataType": "National",
+    "start_date": "1980-01-01",
+    "end_date": "2026-08-31"
+  },
+  {
+    "adm_0_name": "COSTA RICA",
+    "region": "North & Central America",
+    "dataType": "National",
+    "start_date": "1980-01-01",
+    "end_date": "2026-01-03"
+  },
+  {
+    "adm_0_name": "COTE D'IVOIRE",
+    "region": "Sub-Saharan Africa",
+    "dataType": "National",
+    "start_date": "2010-01-01",
+    "end_date": "2026-10-31"
+  },
+  {
+    "adm_0_name": "CROATIA",
+    "region": "Europe, Middle East & North Africa",
+    "dataType": "National",
+    "start_date": "2010-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "adm_0_name": "CUBA",
+    "region": "Caribbean",
+    "dataType": "National",
+    "start_date": "1977-01-01",
+    "end_date": "2025-12-31"
+  },
+  {
+    "adm_0_name": "CURACAO",
+    "region": "Caribbean",
     "dataType": "National",
     "start_date": "1980-01-01",
     "end_date": "2024-12-28"
   },
   {
-    "adm_0_name": "COSTA RICA",
-    "region": "PAHO",
+    "adm_0_name": "DEMOCRATIC REPUBLIC OF CONGO",
+    "region": "Sub-Saharan Africa",
     "dataType": "National",
-    "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "start_date": "2016-01-01",
+    "end_date": "2016-12-31"
   },
   {
-    "adm_0_name": "COTE D'IVOIRE",
-    "region": "AFRO",
+    "adm_0_name": "DJIBOUTI",
+    "region": "Sub-Saharan Africa",
     "dataType": "National",
-    "start_date": "2023-01-01",
-    "end_date": "2025-03-31"
-  },
-  {
-    "adm_0_name": "CUBA",
-    "region": "PAHO",
-    "dataType": "National",
-    "start_date": "1977-01-01",
-    "end_date": "2024-12-31"
-  },
-  {
-    "adm_0_name": "CURACAO",
-    "region": "PAHO",
-    "dataType": "National",
-    "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "start_date": "1991-01-01",
+    "end_date": "2012-12-31"
   },
   {
     "adm_0_name": "DOMINICA",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "National",
     "start_date": "1962-01-01",
     "end_date": "2023-12-31"
   },
   {
     "adm_0_name": "DOMINICAN REPUBLIC",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "National",
     "start_date": "1960-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "ECUADOR",
-    "region": "PAHO",
+    "region": "South America",
     "dataType": "National",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
+  },
+  {
+    "adm_0_name": "EGYPT",
+    "region": "Europe, Middle East & North Africa",
+    "dataType": "National",
+    "start_date": "2015-01-01",
+    "end_date": "2023-12-31"
   },
   {
     "adm_0_name": "EL SALVADOR",
-    "region": "PAHO",
+    "region": "North & Central America",
     "dataType": "National",
     "start_date": "1978-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "ERITREA",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "National",
-    "start_date": "2024-01-01",
-    "end_date": "2025-02-28"
+    "start_date": "2005-01-01",
+    "end_date": "2026-06-30"
   },
   {
     "adm_0_name": "ETHIOPIA",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "National",
-    "start_date": "2023-04-01",
-    "end_date": "2025-03-31"
+    "start_date": "2013-09-08",
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "FIJI",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "National",
     "start_date": "1971-01-01",
-    "end_date": "2024-09-30"
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "FRANCE",
-    "region": "EURO",
+    "region": "Europe, Middle East & North Africa",
     "dataType": "National",
     "start_date": "2008-01-01",
-    "end_date": "2025-03-31"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "FRENCH GUIANA",
-    "region": "PAHO",
+    "region": "South America",
     "dataType": "National",
     "start_date": "1973-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2025-12-31"
   },
   {
     "adm_0_name": "FRENCH POLYNESIA",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "National",
     "start_date": "1979-01-01",
-    "end_date": "2024-09-30"
+    "end_date": "2026-08-31"
+  },
+  {
+    "adm_0_name": "GABON",
+    "region": "Sub-Saharan Africa",
+    "dataType": "National",
+    "start_date": "2007-01-01",
+    "end_date": "2024-12-31"
   },
   {
     "adm_0_name": "GHANA",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "National",
-    "start_date": "2024-01-01",
-    "end_date": "2025-03-31"
+    "start_date": "2018-01-01",
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "GRENADA",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "National",
     "start_date": "1969-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "GUADELOUPE",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "National",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2025-12-31"
   },
   {
     "adm_0_name": "GUAM",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "National",
     "start_date": "1983-01-01",
-    "end_date": "2024-12-28"
+    "end_date": "2025-12-31"
   },
   {
     "adm_0_name": "GUATEMALA",
-    "region": "PAHO",
+    "region": "North & Central America",
     "dataType": "National",
     "start_date": "1978-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "GUINEA",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "National",
-    "start_date": "2024-01-01",
-    "end_date": "2024-07-31"
+    "start_date": "2023-01-01",
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "GUYANA",
-    "region": "PAHO",
+    "region": "South America",
     "dataType": "National",
     "start_date": "1978-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "HAITI",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "National",
     "start_date": "1972-01-01",
-    "end_date": "2022-12-31"
+    "end_date": "2023-12-31"
   },
   {
     "adm_0_name": "HONDURAS",
-    "region": "PAHO",
+    "region": "North & Central America",
     "dataType": "National",
     "start_date": "1978-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "HONG KONG",
-    "region": "WPRO",
+    "region": "East & Southeast Asia",
     "dataType": "National",
     "start_date": "1994-01-01",
-    "end_date": "2025-03-31"
+    "end_date": "2025-12-31"
   },
   {
     "adm_0_name": "INDIA",
-    "region": "SEARO",
+    "region": "South Asia",
     "dataType": "National",
     "start_date": "1991-01-01",
-    "end_date": "2025-01-31"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "INDONESIA",
-    "region": "SEARO",
+    "region": "East & Southeast Asia",
     "dataType": "National",
     "start_date": "1968-01-01",
-    "end_date": "2024-10-31"
+    "end_date": "2026-09-30"
+  },
+  {
+    "adm_0_name": "IRAN (ISLAMIC REPUBLIC OF)",
+    "region": "South Asia",
+    "dataType": "National",
+    "start_date": "2024-01-01",
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "ITALY",
-    "region": "EURO",
+    "region": "Europe, Middle East & North Africa",
     "dataType": "National",
     "start_date": "2008-01-01",
-    "end_date": "2025-03-31"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "JAMAICA",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "National",
     "start_date": "1960-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "JAPAN",
-    "region": "WPRO",
+    "region": "East & Southeast Asia",
     "dataType": "National",
     "start_date": "1999-01-01",
-    "end_date": "2019-12-31"
+    "end_date": "2024-12-31"
   },
   {
     "adm_0_name": "KENYA",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "National",
-    "start_date": "2024-01-01",
-    "end_date": "2025-02-28"
+    "start_date": "2013-01-01",
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "KIRIBATI",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "National",
     "start_date": "1979-01-01",
-    "end_date": "2024-12-28"
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "LAO PEOPLE'S DEMOCRATIC REPUBLIC",
-    "region": "WPRO",
+    "region": "East & Southeast Asia",
     "dataType": "National",
     "start_date": "1979-01-01",
-    "end_date": "2025-03-31"
+    "end_date": "2026-10-31"
+  },
+  {
+    "adm_0_name": "LIBERIA",
+    "region": "Sub-Saharan Africa",
+    "dataType": "National",
+    "start_date": "2024-01-01",
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "MACAU",
-    "region": "WPRO",
+    "region": "East & Southeast Asia",
     "dataType": "National",
     "start_date": "2000-01-01",
-    "end_date": "2018-12-31"
+    "end_date": "2024-12-31"
+  },
+  {
+    "adm_0_name": "MADAGASCAR",
+    "region": "Sub-Saharan Africa",
+    "dataType": "National",
+    "start_date": "2006-01-01",
+    "end_date": "2024-06-30"
   },
   {
     "adm_0_name": "MALAYSIA",
-    "region": "WPRO",
+    "region": "East & Southeast Asia",
     "dataType": "National",
     "start_date": "1963-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "MALDIVES",
-    "region": "SEARO",
+    "region": "South Asia",
     "dataType": "National",
     "start_date": "1985-01-01",
-    "end_date": "2025-03-31"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "MALI",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "National",
-    "start_date": "2024-01-01",
-    "end_date": "2025-03-31"
+    "start_date": "2008-01-01",
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "MARSHALL ISLANDS",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "National",
     "start_date": "1989-01-01",
-    "end_date": "2024-12-28"
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "MARTINIQUE",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "National",
     "start_date": "1975-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2025-12-31"
   },
   {
     "adm_0_name": "MAURITANIA",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "National",
-    "start_date": "2023-01-01",
-    "end_date": "2025-03-31"
+    "start_date": "2017-01-01",
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "MAURITIUS",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "National",
-    "start_date": "2023-12-01",
-    "end_date": "2025-03-31"
+    "start_date": "2009-01-01",
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "MAYOTTE",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "National",
-    "start_date": "2024-01-01",
-    "end_date": "2024-10-31"
+    "start_date": "2010-01-01",
+    "end_date": "2025-11-30"
   },
   {
     "adm_0_name": "MEXICO",
-    "region": "PAHO",
+    "region": "North & Central America",
     "dataType": "National",
     "start_date": "1971-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2025-12-31"
   },
   {
     "adm_0_name": "MICRONESIA (FEDERATED STATES OF)",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "National",
-    "start_date": "1993-01-01",
-    "end_date": "2024-12-28"
-  },
-  {
-    "adm_0_name": "MONGOLIA",
-    "dataType": "National",
-    "start_date": "2000-01-01",
-    "end_date": "2015-12-31"
+    "start_date": "1990-01-01",
+    "end_date": "2026-06-30"
   },
   {
     "adm_0_name": "MONTSERRAT",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "National",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-28"
+    "end_date": "2026-01-03"
+  },
+  {
+    "adm_0_name": "MOZAMBIQUE",
+    "region": "Sub-Saharan Africa",
+    "dataType": "National",
+    "start_date": "2015-01-01",
+    "end_date": "2024-06-30"
   },
   {
     "adm_0_name": "MYANMAR",
-    "region": "SEARO",
+    "region": "East & Southeast Asia",
     "dataType": "National",
     "start_date": "1970-01-01",
-    "end_date": "2025-02-28"
+    "end_date": "2026-09-30"
   },
   {
     "adm_0_name": "NAURU",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "National",
     "start_date": "1979-01-01",
-    "end_date": "2024-12-28"
+    "end_date": "2026-06-30"
   },
   {
     "adm_0_name": "NEPAL",
-    "region": "SEARO",
+    "region": "South Asia",
     "dataType": "National",
     "start_date": "1985-01-01",
-    "end_date": "2025-03-31"
+    "end_date": "2026-11-30"
   },
   {
     "adm_0_name": "NEW CALEDONIA",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "National",
     "start_date": "1979-01-01",
-    "end_date": "2024-12-31"
-  },
-  {
-    "adm_0_name": "NEW ZEALAND",
-    "dataType": "National",
-    "start_date": "1988-01-01",
-    "end_date": "2024-12-28"
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "NICARAGUA",
-    "region": "PAHO",
+    "region": "North & Central America",
     "dataType": "National",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "NIGER",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "National",
-    "start_date": "2024-01-01",
-    "end_date": "2025-03-31"
+    "start_date": "2022-01-01",
+    "end_date": "2026-10-31"
+  },
+  {
+    "adm_0_name": "NIGERIA",
+    "region": "Sub-Saharan Africa",
+    "dataType": "National",
+    "start_date": "2014-01-01",
+    "end_date": "2023-12-31"
   },
   {
     "adm_0_name": "NIUE",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "National",
     "start_date": "1979-01-01",
     "end_date": "2024-12-28"
   },
   {
     "adm_0_name": "NORTHERN MARIANA ISLANDS",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "National",
     "start_date": "1992-01-01",
-    "end_date": "2024-12-28"
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "OMAN",
-    "region": "EMRO",
+    "region": "Europe, Middle East & North Africa",
     "dataType": "National",
     "start_date": "2001-01-01",
     "end_date": "2023-12-31"
   },
   {
     "adm_0_name": "PAKISTAN",
-    "region": "EMRO",
+    "region": "South Asia",
     "dataType": "National",
     "start_date": "1994-01-01",
-    "end_date": "2025-01-31"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "PALAU",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "National",
     "start_date": "1988-01-01",
-    "end_date": "2024-09-30"
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "PANAMA",
-    "region": "PAHO",
+    "region": "North & Central America",
     "dataType": "National",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "PAPUA NEW GUINEA",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "National",
     "start_date": "1981-01-01",
     "end_date": "2024-12-28"
   },
   {
     "adm_0_name": "PARAGUAY",
-    "region": "PAHO",
+    "region": "South America",
     "dataType": "National",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "PERU",
-    "region": "PAHO",
+    "region": "South America",
     "dataType": "National",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "PHILIPPINES",
-    "region": "WPRO",
+    "region": "East & Southeast Asia",
     "dataType": "National",
     "start_date": "1955-01-01",
-    "end_date": "2023-11-25"
+    "end_date": "2023-12-31"
   },
   {
-    "adm_0_name": "PITCAIRN",
-    "region": "WPRO",
+    "adm_0_name": "PORTUGAL",
+    "region": "Europe, Middle East & North Africa",
     "dataType": "National",
-    "start_date": "2000-01-01",
-    "end_date": "2024-12-28"
+    "start_date": "2012-01-01",
+    "end_date": "2025-04-30"
   },
   {
     "adm_0_name": "PUERTO RICO",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "National",
     "start_date": "1960-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "REUNION",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "National",
-    "start_date": "2024-01-01",
-    "end_date": "2025-01-31"
+    "start_date": "2004-01-01",
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "SAINT BARTHELEMY",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "National",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "SAINT KITTS AND NEVIS",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "National",
     "start_date": "1960-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "SAINT LUCIA",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "National",
     "start_date": "1960-01-01",
-    "end_date": "2024-12-28"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "SAINT MARTIN",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "National",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2025-12-31"
   },
   {
     "adm_0_name": "SAINT VINCENT AND THE GRENADINES",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "National",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "SAMOA",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "National",
     "start_date": "1979-01-01",
-    "end_date": "2024-08-31"
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "SAO TOME AND PRINCIPE",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "National",
-    "start_date": "2023-04-01",
-    "end_date": "2025-03-31"
+    "start_date": "2022-01-01",
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "SAUDI ARABIA",
-    "region": "EMRO",
+    "region": "Europe, Middle East & North Africa",
     "dataType": "National",
     "start_date": "1990-01-01",
-    "end_date": "2024-08-31"
+    "end_date": "2024-12-31"
   },
   {
     "adm_0_name": "SENEGAL",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "National",
-    "start_date": "2024-01-01",
-    "end_date": "2025-03-31"
+    "start_date": "1990-01-01",
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "SEYCHELLES",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "National",
-    "start_date": "2023-01-01",
-    "end_date": "2025-03-31"
+    "start_date": "2016-01-01",
+    "end_date": "2026-08-31"
+  },
+  {
+    "adm_0_name": "SIERRA LEONE",
+    "region": "Sub-Saharan Africa",
+    "dataType": "National",
+    "start_date": "2024-01-01",
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "SINGAPORE",
-    "region": "WPRO",
+    "region": "East & Southeast Asia",
     "dataType": "National",
     "start_date": "1960-01-01",
-    "end_date": "2025-03-31"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "SINT MAARTEN",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "National",
     "start_date": "2004-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "SOLOMON ISLANDS",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "National",
-    "start_date": "1991-01-01",
-    "end_date": "2024-12-28"
+    "start_date": "1990-01-01",
+    "end_date": "2026-08-31"
+  },
+  {
+    "adm_0_name": "SOMALIA",
+    "region": "Sub-Saharan Africa",
+    "dataType": "National",
+    "start_date": "2011-01-01",
+    "end_date": "2022-12-31"
+  },
+  {
+    "adm_0_name": "SOUTH SUDAN",
+    "region": "Sub-Saharan Africa",
+    "dataType": "National",
+    "start_date": "2014-01-01",
+    "end_date": "2024-06-30"
   },
   {
     "adm_0_name": "SPAIN",
-    "region": "EURO",
+    "region": "Europe, Middle East & North Africa",
     "dataType": "National",
     "start_date": "2008-01-01",
-    "end_date": "2025-03-31"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "SRI LANKA",
-    "region": "SEARO",
+    "region": "South Asia",
     "dataType": "National",
     "start_date": "1965-01-01",
-    "end_date": "2024-08-31"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "SUDAN",
-    "region": "EMRO",
+    "region": "Europe, Middle East & North Africa",
     "dataType": "National",
-    "start_date": "2019-07-28",
-    "end_date": "2025-03-31"
+    "start_date": "2005-01-01",
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "SURINAME",
-    "region": "PAHO",
+    "region": "South America",
     "dataType": "National",
     "start_date": "1978-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "TAIWAN",
-    "region": "WPRO",
+    "region": "East & Southeast Asia",
     "dataType": "National",
     "start_date": "1990-01-01",
     "end_date": "2024-12-28"
   },
   {
     "adm_0_name": "THAILAND",
-    "region": "SEARO",
+    "region": "East & Southeast Asia",
     "dataType": "National",
     "start_date": "1958-01-01",
-    "end_date": "2025-03-31"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "TIMOR-LESTE",
-    "region": "SEARO",
+    "region": "East & Southeast Asia",
     "dataType": "National",
     "start_date": "1985-01-01",
-    "end_date": "2024-10-31"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "TOGO",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "National",
     "start_date": "2023-09-01",
-    "end_date": "2025-03-31"
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "TOKELAU",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "National",
     "start_date": "1982-01-01",
-    "end_date": "2024-09-30"
+    "end_date": "2026-07-31"
   },
   {
     "adm_0_name": "TONGA",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "National",
     "start_date": "1980-01-01",
-    "end_date": "2024-08-31"
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "TRINIDAD AND TOBAGO",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "National",
     "start_date": "1978-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "TURKS AND CAICOS ISLANDS",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "National",
     "start_date": "1974-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "TUVALU",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "National",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-28"
+    "end_date": "2026-07-31"
   },
   {
     "adm_0_name": "UNITED REPUBLIC OF TANZANIA",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "National",
-    "start_date": "2024-01-01",
-    "end_date": "2025-03-31"
+    "start_date": "2013-01-01",
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "UNITED STATES OF AMERICA",
-    "region": "PAHO",
+    "region": "North & Central America",
     "dataType": "National",
     "start_date": "1924-01-20",
-    "end_date": "2024-12-28"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "URUGUAY",
-    "region": "PAHO",
+    "region": "South America",
     "dataType": "National",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "VANUATU",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "National",
     "start_date": "1979-01-01",
-    "end_date": "2024-09-30"
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "VENEZUELA",
-    "region": "PAHO",
+    "region": "South America",
     "dataType": "National",
     "start_date": "1960-01-01",
-    "end_date": "2023-12-30"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "VIET NAM",
-    "region": "WPRO",
+    "region": "East & Southeast Asia",
     "dataType": "National",
     "start_date": "1960-01-01",
-    "end_date": "2025-03-31"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "VIRGIN ISLANDS (UK)",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "National",
     "start_date": "1960-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "VIRGIN ISLANDS (US)",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "National",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-28"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "WALLIS AND FUTUNA",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "National",
-    "start_date": "1991-01-01",
-    "end_date": "2024-09-30"
+    "start_date": "1990-01-01",
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "YEMEN",
-    "region": "EMRO",
+    "region": "Europe, Middle East & North Africa",
     "dataType": "National",
     "start_date": "2015-01-01",
-    "end_date": "2024-07-27"
+    "end_date": "2024-12-31"
   },
   {
     "adm_0_name": "AFGHANISTAN",
-    "region": "EMRO",
+    "region": "South Asia",
     "dataType": "Spatial",
-    "start_date": "2021-09-05",
-    "end_date": "2025-03-31"
+    "start_date": "2019-01-01",
+    "end_date": "2026-09-30"
   },
   {
     "adm_0_name": "AMERICAN SAMOA",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "Spatial",
     "start_date": "1955-01-01",
     "end_date": "2024-12-28"
   },
   {
     "adm_0_name": "ANGOLA",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Spatial",
-    "start_date": "2024-01-01",
-    "end_date": "2025-02-28"
+    "start_date": "2013-01-01",
+    "end_date": "2026-06-30"
   },
   {
     "adm_0_name": "ANGUILLA",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Spatial",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "ANTIGUA AND BARBUDA",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Spatial",
     "start_date": "1960-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "ARGENTINA",
-    "region": "PAHO",
+    "region": "South America",
     "dataType": "Spatial",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "ARUBA",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Spatial",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "AUSTRALIA",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "Spatial",
     "start_date": "1979-01-01",
-    "end_date": "2025-04-30"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "BAHAMAS",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Spatial",
     "start_date": "1960-01-01",
     "end_date": "2024-12-31"
   },
   {
     "adm_0_name": "BANGLADESH",
-    "region": "SEARO",
+    "region": "South Asia",
     "dataType": "Spatial",
     "start_date": "1980-01-01",
-    "end_date": "2025-03-31"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "BARBADOS",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Spatial",
     "start_date": "1977-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "BELIZE",
-    "region": "PAHO",
+    "region": "North & Central America",
     "dataType": "Spatial",
     "start_date": "1978-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "BENIN",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Spatial",
-    "start_date": "2024-01-01",
-    "end_date": "2025-03-31"
+    "start_date": "2019-01-01",
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "BERMUDA",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Spatial",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "BHUTAN",
-    "region": "SEARO",
+    "region": "South Asia",
     "dataType": "Spatial",
     "start_date": "1985-01-01",
-    "end_date": "2024-10-31"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "BOLIVIA",
-    "region": "PAHO",
+    "region": "South America",
     "dataType": "Spatial",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "BONAIRE, SAINT EUSTATIUS AND SABA",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Spatial",
     "start_date": "1980-01-01",
     "end_date": "2024-12-31"
   },
   {
     "adm_0_name": "BRAZIL",
-    "region": "PAHO",
+    "region": "South America",
     "dataType": "Spatial",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "BRUNEI DARUSSALAM",
-    "region": "WPRO",
+    "region": "East & Southeast Asia",
     "dataType": "Spatial",
-    "start_date": "1995-01-01",
+    "start_date": "1994-01-01",
     "end_date": "2017-12-31"
   },
   {
     "adm_0_name": "BURKINA FASO",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Spatial",
-    "start_date": "2024-01-01",
-    "end_date": "2025-03-31"
+    "start_date": "2015-01-01",
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "CABO VERDE",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Spatial",
-    "start_date": "2023-11-01",
-    "end_date": "2025-03-31"
+    "start_date": "2009-01-01",
+    "end_date": "2026-07-31"
   },
   {
     "adm_0_name": "CAMBODIA",
-    "region": "WPRO",
+    "region": "East & Southeast Asia",
     "dataType": "Spatial",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "CAMEROON",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Spatial",
-    "start_date": "2024-01-01",
-    "end_date": "2025-03-31"
-  },
-  {
-    "adm_0_name": "CANADA",
-    "dataType": "Spatial",
-    "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "start_date": "2015-01-01",
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "CAYMAN ISLANDS",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Spatial",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "CENTRAL AFRICAN REPUBLIC",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Spatial",
     "start_date": "2024-01-01",
-    "end_date": "2024-09-30"
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "CHAD",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Spatial",
-    "start_date": "2024-01-01",
-    "end_date": "2025-03-31"
+    "start_date": "2023-01-01",
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "CHILE",
-    "region": "PAHO",
+    "region": "South America",
     "dataType": "Spatial",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "CHINA",
-    "region": "WPRO",
+    "region": "East & Southeast Asia",
     "dataType": "Spatial",
     "start_date": "1979-01-01",
-    "end_date": "2025-02-28"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "COLOMBIA",
-    "region": "PAHO",
+    "region": "South America",
     "dataType": "Spatial",
     "start_date": "1960-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
+  },
+  {
+    "adm_0_name": "COMOROS",
+    "region": "Sub-Saharan Africa",
+    "dataType": "Spatial",
+    "start_date": "1993-01-01",
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "COOK ISLANDS",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "Spatial",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-28"
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "COSTA RICA",
-    "region": "PAHO",
+    "region": "North & Central America",
     "dataType": "Spatial",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "COTE D'IVOIRE",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Spatial",
-    "start_date": "2023-01-01",
-    "end_date": "2025-03-31"
+    "start_date": "2010-01-01",
+    "end_date": "2026-10-31"
   },
   {
-    "adm_0_name": "CUBA",
-    "region": "PAHO",
+    "adm_0_name": "CROATIA",
+    "region": "Europe, Middle East & North Africa",
     "dataType": "Spatial",
-    "start_date": "1977-01-01",
+    "start_date": "2010-01-01",
     "end_date": "2024-12-31"
   },
   {
+    "adm_0_name": "CUBA",
+    "region": "Caribbean",
+    "dataType": "Spatial",
+    "start_date": "1977-01-01",
+    "end_date": "2026-01-03"
+  },
+  {
     "adm_0_name": "CURACAO",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Spatial",
     "start_date": "1980-01-01",
     "end_date": "2024-12-31"
   },
   {
+    "adm_0_name": "DEMOCRATIC REPUBLIC OF CONGO",
+    "region": "Sub-Saharan Africa",
+    "dataType": "Spatial",
+    "start_date": "2016-01-01",
+    "end_date": "2016-12-31"
+  },
+  {
+    "adm_0_name": "DJIBOUTI",
+    "region": "Sub-Saharan Africa",
+    "dataType": "Spatial",
+    "start_date": "1991-01-01",
+    "end_date": "2012-12-31"
+  },
+  {
     "adm_0_name": "DOMINICA",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Spatial",
     "start_date": "1962-01-01",
     "end_date": "2023-12-31"
   },
   {
     "adm_0_name": "DOMINICAN REPUBLIC",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Spatial",
     "start_date": "1960-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "ECUADOR",
-    "region": "PAHO",
+    "region": "South America",
     "dataType": "Spatial",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
+  },
+  {
+    "adm_0_name": "EGYPT",
+    "region": "Europe, Middle East & North Africa",
+    "dataType": "Spatial",
+    "start_date": "2015-01-01",
+    "end_date": "2023-12-31"
   },
   {
     "adm_0_name": "EL SALVADOR",
-    "region": "PAHO",
+    "region": "North & Central America",
     "dataType": "Spatial",
     "start_date": "1978-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "ERITREA",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Spatial",
-    "start_date": "2024-01-01",
-    "end_date": "2025-02-28"
+    "start_date": "2005-01-01",
+    "end_date": "2026-06-30"
   },
   {
     "adm_0_name": "ETHIOPIA",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Spatial",
-    "start_date": "2023-04-01",
-    "end_date": "2025-03-31"
+    "start_date": "2013-01-01",
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "FIJI",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "Spatial",
     "start_date": "1971-01-01",
-    "end_date": "2024-12-28"
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "FRANCE",
-    "region": "EURO",
+    "region": "Europe, Middle East & North Africa",
     "dataType": "Spatial",
     "start_date": "2008-01-01",
-    "end_date": "2025-03-31"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "FRENCH GUIANA",
-    "region": "PAHO",
+    "region": "South America",
     "dataType": "Spatial",
     "start_date": "1973-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "FRENCH POLYNESIA",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "Spatial",
     "start_date": "1979-01-01",
-    "end_date": "2024-12-28"
+    "end_date": "2026-08-31"
+  },
+  {
+    "adm_0_name": "GABON",
+    "region": "Sub-Saharan Africa",
+    "dataType": "Spatial",
+    "start_date": "2007-01-01",
+    "end_date": "2024-12-31"
   },
   {
     "adm_0_name": "GHANA",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Spatial",
-    "start_date": "2024-01-01",
-    "end_date": "2025-03-31"
+    "start_date": "2018-01-01",
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "GRENADA",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Spatial",
     "start_date": "1969-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "GUADELOUPE",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Spatial",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "GUAM",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "Spatial",
     "start_date": "1983-01-01",
-    "end_date": "2024-12-28"
+    "end_date": "2025-12-31"
   },
   {
     "adm_0_name": "GUATEMALA",
-    "region": "PAHO",
+    "region": "North & Central America",
     "dataType": "Spatial",
     "start_date": "1978-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "GUINEA",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Spatial",
-    "start_date": "2024-01-01",
-    "end_date": "2024-07-31"
+    "start_date": "2023-01-01",
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "GUYANA",
-    "region": "PAHO",
+    "region": "South America",
     "dataType": "Spatial",
     "start_date": "1978-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "HAITI",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Spatial",
     "start_date": "1972-01-01",
-    "end_date": "2022-12-31"
+    "end_date": "2023-12-31"
   },
   {
     "adm_0_name": "HONDURAS",
-    "region": "PAHO",
+    "region": "North & Central America",
     "dataType": "Spatial",
     "start_date": "1978-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "HONG KONG",
-    "region": "WPRO",
+    "region": "East & Southeast Asia",
     "dataType": "Spatial",
     "start_date": "1994-01-01",
-    "end_date": "2025-03-31"
+    "end_date": "2025-12-31"
   },
   {
     "adm_0_name": "INDIA",
-    "region": "SEARO",
+    "region": "South Asia",
     "dataType": "Spatial",
     "start_date": "1991-01-01",
-    "end_date": "2025-01-31"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "INDONESIA",
-    "region": "SEARO",
+    "region": "East & Southeast Asia",
     "dataType": "Spatial",
     "start_date": "1968-01-01",
-    "end_date": "2024-10-31"
+    "end_date": "2026-09-30"
+  },
+  {
+    "adm_0_name": "IRAN (ISLAMIC REPUBLIC OF)",
+    "region": "South Asia",
+    "dataType": "Spatial",
+    "start_date": "2024-01-01",
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "ITALY",
-    "region": "EURO",
+    "region": "Europe, Middle East & North Africa",
     "dataType": "Spatial",
     "start_date": "2008-01-01",
-    "end_date": "2025-03-31"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "JAMAICA",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Spatial",
     "start_date": "1960-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "JAPAN",
-    "region": "WPRO",
+    "region": "East & Southeast Asia",
     "dataType": "Spatial",
     "start_date": "1999-01-01",
-    "end_date": "2019-12-31"
+    "end_date": "2024-12-31"
   },
   {
     "adm_0_name": "KENYA",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Spatial",
-    "start_date": "2024-01-01",
-    "end_date": "2025-02-28"
+    "start_date": "2012-12-30",
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "KIRIBATI",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "Spatial",
     "start_date": "1979-01-01",
-    "end_date": "2024-12-28"
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "LAO PEOPLE'S DEMOCRATIC REPUBLIC",
-    "region": "WPRO",
+    "region": "East & Southeast Asia",
     "dataType": "Spatial",
     "start_date": "1979-01-01",
-    "end_date": "2025-03-31"
+    "end_date": "2026-10-31"
+  },
+  {
+    "adm_0_name": "LIBERIA",
+    "region": "Sub-Saharan Africa",
+    "dataType": "Spatial",
+    "start_date": "2024-01-01",
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "MACAU",
-    "region": "WPRO",
+    "region": "East & Southeast Asia",
     "dataType": "Spatial",
     "start_date": "2000-01-01",
-    "end_date": "2018-12-31"
+    "end_date": "2024-12-31"
+  },
+  {
+    "adm_0_name": "MADAGASCAR",
+    "region": "Sub-Saharan Africa",
+    "dataType": "Spatial",
+    "start_date": "2006-01-01",
+    "end_date": "2024-06-30"
   },
   {
     "adm_0_name": "MALAYSIA",
-    "region": "WPRO",
+    "region": "East & Southeast Asia",
     "dataType": "Spatial",
     "start_date": "1963-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "MALDIVES",
-    "region": "SEARO",
+    "region": "South Asia",
     "dataType": "Spatial",
     "start_date": "1985-01-01",
-    "end_date": "2025-03-31"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "MALI",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Spatial",
-    "start_date": "2024-01-01",
-    "end_date": "2025-03-31"
+    "start_date": "2008-01-01",
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "MARSHALL ISLANDS",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "Spatial",
     "start_date": "1989-01-01",
-    "end_date": "2024-12-28"
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "MARTINIQUE",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Spatial",
     "start_date": "1975-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "MAURITANIA",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Spatial",
-    "start_date": "2023-01-01",
-    "end_date": "2025-03-31"
+    "start_date": "2017-01-01",
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "MAURITIUS",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Spatial",
-    "start_date": "2023-12-01",
-    "end_date": "2025-03-31"
+    "start_date": "2009-01-01",
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "MAYOTTE",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Spatial",
-    "start_date": "2024-01-01",
-    "end_date": "2024-10-31"
+    "start_date": "2010-01-01",
+    "end_date": "2025-11-30"
   },
   {
     "adm_0_name": "MEXICO",
-    "region": "PAHO",
+    "region": "North & Central America",
     "dataType": "Spatial",
     "start_date": "1971-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "MICRONESIA (FEDERATED STATES OF)",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "Spatial",
-    "start_date": "1993-01-01",
-    "end_date": "2024-12-28"
-  },
-  {
-    "adm_0_name": "MONGOLIA",
-    "dataType": "Spatial",
-    "start_date": "2000-01-01",
-    "end_date": "2015-12-31"
+    "start_date": "1990-01-01",
+    "end_date": "2026-06-30"
   },
   {
     "adm_0_name": "MONTSERRAT",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Spatial",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
+  },
+  {
+    "adm_0_name": "MOZAMBIQUE",
+    "region": "Sub-Saharan Africa",
+    "dataType": "Spatial",
+    "start_date": "2015-01-01",
+    "end_date": "2024-06-30"
   },
   {
     "adm_0_name": "MYANMAR",
-    "region": "SEARO",
+    "region": "East & Southeast Asia",
     "dataType": "Spatial",
     "start_date": "1970-01-01",
-    "end_date": "2025-02-28"
+    "end_date": "2026-09-30"
   },
   {
     "adm_0_name": "NAURU",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "Spatial",
     "start_date": "1979-01-01",
-    "end_date": "2024-12-28"
+    "end_date": "2026-06-30"
   },
   {
     "adm_0_name": "NEPAL",
-    "region": "SEARO",
+    "region": "South Asia",
     "dataType": "Spatial",
     "start_date": "1985-01-01",
-    "end_date": "2025-03-31"
+    "end_date": "2026-11-30"
   },
   {
     "adm_0_name": "NEW CALEDONIA",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "Spatial",
     "start_date": "1979-01-01",
-    "end_date": "2024-12-31"
-  },
-  {
-    "adm_0_name": "NEW ZEALAND",
-    "dataType": "Spatial",
-    "start_date": "1988-01-01",
-    "end_date": "2024-12-28"
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "NICARAGUA",
-    "region": "PAHO",
+    "region": "North & Central America",
     "dataType": "Spatial",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "NIGER",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Spatial",
-    "start_date": "2024-01-01",
-    "end_date": "2025-03-31"
+    "start_date": "2022-01-01",
+    "end_date": "2026-10-31"
+  },
+  {
+    "adm_0_name": "NIGERIA",
+    "region": "Sub-Saharan Africa",
+    "dataType": "Spatial",
+    "start_date": "2014-01-01",
+    "end_date": "2023-12-31"
   },
   {
     "adm_0_name": "NIUE",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "Spatial",
     "start_date": "1979-01-01",
     "end_date": "2024-12-28"
   },
   {
     "adm_0_name": "NORTHERN MARIANA ISLANDS",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "Spatial",
     "start_date": "1992-01-01",
-    "end_date": "2024-12-28"
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "OMAN",
-    "region": "EMRO",
+    "region": "Europe, Middle East & North Africa",
     "dataType": "Spatial",
     "start_date": "2001-01-01",
     "end_date": "2023-12-31"
   },
   {
     "adm_0_name": "PAKISTAN",
-    "region": "EMRO",
+    "region": "South Asia",
     "dataType": "Spatial",
     "start_date": "1994-01-01",
-    "end_date": "2025-01-31"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "PALAU",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "Spatial",
     "start_date": "1988-01-01",
-    "end_date": "2024-12-28"
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "PANAMA",
-    "region": "PAHO",
+    "region": "North & Central America",
     "dataType": "Spatial",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "PAPUA NEW GUINEA",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "Spatial",
     "start_date": "1981-01-01",
     "end_date": "2024-12-28"
   },
   {
     "adm_0_name": "PARAGUAY",
-    "region": "PAHO",
+    "region": "South America",
     "dataType": "Spatial",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "PERU",
-    "region": "PAHO",
+    "region": "South America",
     "dataType": "Spatial",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "PHILIPPINES",
-    "region": "WPRO",
+    "region": "East & Southeast Asia",
     "dataType": "Spatial",
     "start_date": "1955-01-01",
-    "end_date": "2023-11-25"
+    "end_date": "2023-12-31"
   },
   {
-    "adm_0_name": "PITCAIRN",
-    "region": "WPRO",
+    "adm_0_name": "PORTUGAL",
+    "region": "Europe, Middle East & North Africa",
     "dataType": "Spatial",
-    "start_date": "2000-01-01",
-    "end_date": "2024-12-28"
+    "start_date": "2012-01-01",
+    "end_date": "2025-12-31"
   },
   {
     "adm_0_name": "PUERTO RICO",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Spatial",
     "start_date": "1960-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "REUNION",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Spatial",
-    "start_date": "2024-01-01",
-    "end_date": "2025-01-31"
+    "start_date": "2004-01-01",
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "SAINT BARTHELEMY",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Spatial",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "SAINT KITTS AND NEVIS",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Spatial",
     "start_date": "1960-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "SAINT LUCIA",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Spatial",
     "start_date": "1960-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "SAINT MARTIN",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Spatial",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "SAINT VINCENT AND THE GRENADINES",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Spatial",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "SAMOA",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "Spatial",
     "start_date": "1979-01-01",
-    "end_date": "2024-12-28"
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "SAO TOME AND PRINCIPE",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Spatial",
-    "start_date": "2023-04-01",
-    "end_date": "2025-03-31"
+    "start_date": "2022-01-01",
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "SAUDI ARABIA",
-    "region": "EMRO",
+    "region": "Europe, Middle East & North Africa",
     "dataType": "Spatial",
     "start_date": "1990-01-01",
-    "end_date": "2024-08-31"
+    "end_date": "2024-12-31"
   },
   {
     "adm_0_name": "SENEGAL",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Spatial",
-    "start_date": "2024-01-01",
-    "end_date": "2025-03-31"
+    "start_date": "1990-01-01",
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "SEYCHELLES",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Spatial",
-    "start_date": "2023-01-01",
-    "end_date": "2025-03-31"
+    "start_date": "2016-01-01",
+    "end_date": "2026-08-31"
+  },
+  {
+    "adm_0_name": "SIERRA LEONE",
+    "region": "Sub-Saharan Africa",
+    "dataType": "Spatial",
+    "start_date": "2024-01-01",
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "SINGAPORE",
-    "region": "WPRO",
+    "region": "East & Southeast Asia",
     "dataType": "Spatial",
     "start_date": "1960-01-01",
-    "end_date": "2025-03-31"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "SINT MAARTEN",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Spatial",
     "start_date": "2004-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "SOLOMON ISLANDS",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "Spatial",
-    "start_date": "1991-01-01",
-    "end_date": "2024-12-28"
+    "start_date": "1990-01-01",
+    "end_date": "2026-08-31"
+  },
+  {
+    "adm_0_name": "SOMALIA",
+    "region": "Sub-Saharan Africa",
+    "dataType": "Spatial",
+    "start_date": "2011-01-01",
+    "end_date": "2022-12-31"
+  },
+  {
+    "adm_0_name": "SOUTH SUDAN",
+    "region": "Sub-Saharan Africa",
+    "dataType": "Spatial",
+    "start_date": "2014-01-01",
+    "end_date": "2024-06-30"
   },
   {
     "adm_0_name": "SPAIN",
-    "region": "EURO",
+    "region": "Europe, Middle East & North Africa",
     "dataType": "Spatial",
     "start_date": "2008-01-01",
-    "end_date": "2025-03-31"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "SRI LANKA",
-    "region": "SEARO",
+    "region": "South Asia",
     "dataType": "Spatial",
     "start_date": "1965-01-01",
-    "end_date": "2024-08-31"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "SUDAN",
-    "region": "EMRO",
+    "region": "Europe, Middle East & North Africa",
     "dataType": "Spatial",
-    "start_date": "2019-07-28",
-    "end_date": "2025-03-31"
+    "start_date": "2005-01-01",
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "SURINAME",
-    "region": "PAHO",
+    "region": "South America",
     "dataType": "Spatial",
     "start_date": "1978-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "TAIWAN",
-    "region": "WPRO",
+    "region": "East & Southeast Asia",
     "dataType": "Spatial",
     "start_date": "1990-01-01",
     "end_date": "2024-12-28"
   },
   {
     "adm_0_name": "THAILAND",
-    "region": "SEARO",
+    "region": "East & Southeast Asia",
     "dataType": "Spatial",
     "start_date": "1958-01-01",
-    "end_date": "2025-03-31"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "TIMOR-LESTE",
-    "region": "SEARO",
+    "region": "East & Southeast Asia",
     "dataType": "Spatial",
     "start_date": "1985-01-01",
-    "end_date": "2024-10-31"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "TOGO",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Spatial",
-    "start_date": "2023-09-01",
-    "end_date": "2025-03-31"
+    "start_date": "2023-01-01",
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "TOKELAU",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "Spatial",
     "start_date": "1982-01-01",
-    "end_date": "2024-12-28"
+    "end_date": "2026-07-31"
   },
   {
     "adm_0_name": "TONGA",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "Spatial",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-28"
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "TRINIDAD AND TOBAGO",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Spatial",
     "start_date": "1978-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "TURKS AND CAICOS ISLANDS",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Spatial",
     "start_date": "1974-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "TUVALU",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "Spatial",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-28"
+    "end_date": "2026-07-31"
   },
   {
     "adm_0_name": "UNITED REPUBLIC OF TANZANIA",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Spatial",
-    "start_date": "2024-01-01",
-    "end_date": "2025-03-31"
+    "start_date": "2013-01-01",
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "UNITED STATES OF AMERICA",
-    "region": "PAHO",
+    "region": "North & Central America",
     "dataType": "Spatial",
     "start_date": "1924-01-20",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "URUGUAY",
-    "region": "PAHO",
+    "region": "South America",
     "dataType": "Spatial",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "VANUATU",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "Spatial",
     "start_date": "1979-01-01",
-    "end_date": "2024-12-28"
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "VENEZUELA",
-    "region": "PAHO",
+    "region": "South America",
     "dataType": "Spatial",
     "start_date": "1960-01-01",
-    "end_date": "2023-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "VIET NAM",
-    "region": "WPRO",
+    "region": "East & Southeast Asia",
     "dataType": "Spatial",
     "start_date": "1960-01-01",
-    "end_date": "2025-03-31"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "VIRGIN ISLANDS (UK)",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Spatial",
     "start_date": "1960-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "VIRGIN ISLANDS (US)",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Spatial",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "WALLIS AND FUTUNA",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "Spatial",
-    "start_date": "1991-01-01",
-    "end_date": "2024-12-28"
+    "start_date": "1990-01-01",
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "YEMEN",
-    "region": "EMRO",
+    "region": "Europe, Middle East & North Africa",
     "dataType": "Spatial",
     "start_date": "2015-01-01",
-    "end_date": "2024-07-27"
+    "end_date": "2024-12-31"
   },
   {
     "adm_0_name": "AFGHANISTAN",
-    "region": "EMRO",
+    "region": "South Asia",
     "dataType": "Temporal",
-    "start_date": "2021-09-05",
-    "end_date": "2025-03-31"
+    "start_date": "2019-01-01",
+    "end_date": "2026-09-30"
   },
   {
     "adm_0_name": "AMERICAN SAMOA",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "Temporal",
     "start_date": "1955-01-01",
     "end_date": "2024-12-28"
   },
   {
     "adm_0_name": "ANGOLA",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Temporal",
-    "start_date": "2024-01-01",
-    "end_date": "2025-02-28"
+    "start_date": "2013-01-01",
+    "end_date": "2026-06-30"
   },
   {
     "adm_0_name": "ANGUILLA",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Temporal",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "ANTIGUA AND BARBUDA",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Temporal",
     "start_date": "1960-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "ARGENTINA",
-    "region": "PAHO",
+    "region": "South America",
     "dataType": "Temporal",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "ARUBA",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Temporal",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "AUSTRALIA",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "Temporal",
     "start_date": "1979-01-01",
-    "end_date": "2025-04-30"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "BAHAMAS",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Temporal",
     "start_date": "1960-01-01",
     "end_date": "2024-12-31"
   },
   {
     "adm_0_name": "BANGLADESH",
-    "region": "SEARO",
+    "region": "South Asia",
     "dataType": "Temporal",
     "start_date": "1980-01-01",
-    "end_date": "2025-03-31"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "BARBADOS",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Temporal",
     "start_date": "1977-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "BELIZE",
-    "region": "PAHO",
+    "region": "North & Central America",
     "dataType": "Temporal",
     "start_date": "1978-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "BENIN",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Temporal",
-    "start_date": "2024-01-01",
-    "end_date": "2025-03-31"
+    "start_date": "2019-01-01",
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "BERMUDA",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Temporal",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "BHUTAN",
-    "region": "SEARO",
+    "region": "South Asia",
     "dataType": "Temporal",
     "start_date": "1985-01-01",
-    "end_date": "2024-10-31"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "BOLIVIA",
-    "region": "PAHO",
+    "region": "South America",
     "dataType": "Temporal",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "BONAIRE, SAINT EUSTATIUS AND SABA",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Temporal",
     "start_date": "1980-01-01",
     "end_date": "2024-12-31"
   },
   {
     "adm_0_name": "BRAZIL",
-    "region": "PAHO",
+    "region": "South America",
     "dataType": "Temporal",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "BRUNEI DARUSSALAM",
-    "region": "WPRO",
+    "region": "East & Southeast Asia",
     "dataType": "Temporal",
-    "start_date": "1995-01-01",
+    "start_date": "1994-01-01",
     "end_date": "2017-12-31"
   },
   {
     "adm_0_name": "BURKINA FASO",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Temporal",
-    "start_date": "2024-01-01",
-    "end_date": "2025-03-31"
+    "start_date": "2015-01-01",
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "CABO VERDE",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Temporal",
-    "start_date": "2023-11-01",
-    "end_date": "2025-03-31"
+    "start_date": "2009-01-01",
+    "end_date": "2026-07-31"
   },
   {
     "adm_0_name": "CAMBODIA",
-    "region": "WPRO",
+    "region": "East & Southeast Asia",
     "dataType": "Temporal",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-21"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "CAMEROON",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Temporal",
-    "start_date": "2024-01-01",
-    "end_date": "2025-03-31"
-  },
-  {
-    "adm_0_name": "CANADA",
-    "dataType": "Temporal",
-    "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "start_date": "2015-01-01",
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "CAYMAN ISLANDS",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Temporal",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "CENTRAL AFRICAN REPUBLIC",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Temporal",
     "start_date": "2024-01-01",
-    "end_date": "2024-09-30"
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "CHAD",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Temporal",
-    "start_date": "2024-01-01",
-    "end_date": "2025-03-31"
+    "start_date": "2023-01-01",
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "CHILE",
-    "region": "PAHO",
+    "region": "South America",
     "dataType": "Temporal",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "CHINA",
-    "region": "WPRO",
+    "region": "East & Southeast Asia",
     "dataType": "Temporal",
     "start_date": "1979-01-01",
-    "end_date": "2025-02-28"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "COLOMBIA",
-    "region": "PAHO",
+    "region": "South America",
     "dataType": "Temporal",
     "start_date": "1960-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
+  },
+  {
+    "adm_0_name": "COMOROS",
+    "region": "Sub-Saharan Africa",
+    "dataType": "Temporal",
+    "start_date": "1993-01-01",
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "COOK ISLANDS",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "Temporal",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-28"
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "COSTA RICA",
-    "region": "PAHO",
+    "region": "North & Central America",
     "dataType": "Temporal",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "COTE D'IVOIRE",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Temporal",
-    "start_date": "2023-01-01",
-    "end_date": "2025-03-31"
+    "start_date": "2010-01-01",
+    "end_date": "2026-10-31"
   },
   {
-    "adm_0_name": "CUBA",
-    "region": "PAHO",
+    "adm_0_name": "CROATIA",
+    "region": "Europe, Middle East & North Africa",
     "dataType": "Temporal",
-    "start_date": "1977-01-01",
+    "start_date": "2010-01-01",
     "end_date": "2024-12-31"
   },
   {
+    "adm_0_name": "CUBA",
+    "region": "Caribbean",
+    "dataType": "Temporal",
+    "start_date": "1977-01-01",
+    "end_date": "2026-01-03"
+  },
+  {
     "adm_0_name": "CURACAO",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Temporal",
     "start_date": "1980-01-01",
     "end_date": "2024-12-31"
   },
   {
+    "adm_0_name": "DEMOCRATIC REPUBLIC OF CONGO",
+    "region": "Sub-Saharan Africa",
+    "dataType": "Temporal",
+    "start_date": "2016-01-01",
+    "end_date": "2016-12-31"
+  },
+  {
+    "adm_0_name": "DJIBOUTI",
+    "region": "Sub-Saharan Africa",
+    "dataType": "Temporal",
+    "start_date": "1991-01-01",
+    "end_date": "2012-12-31"
+  },
+  {
     "adm_0_name": "DOMINICA",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Temporal",
     "start_date": "1962-01-01",
     "end_date": "2023-12-31"
   },
   {
     "adm_0_name": "DOMINICAN REPUBLIC",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Temporal",
     "start_date": "1960-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "ECUADOR",
-    "region": "PAHO",
+    "region": "South America",
     "dataType": "Temporal",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
+  },
+  {
+    "adm_0_name": "EGYPT",
+    "region": "Europe, Middle East & North Africa",
+    "dataType": "Temporal",
+    "start_date": "2015-01-01",
+    "end_date": "2023-12-31"
   },
   {
     "adm_0_name": "EL SALVADOR",
-    "region": "PAHO",
+    "region": "North & Central America",
     "dataType": "Temporal",
     "start_date": "1978-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "ERITREA",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Temporal",
-    "start_date": "2024-01-01",
-    "end_date": "2025-02-28"
+    "start_date": "2005-01-01",
+    "end_date": "2026-06-30"
   },
   {
     "adm_0_name": "ETHIOPIA",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Temporal",
-    "start_date": "2023-04-01",
-    "end_date": "2025-03-31"
+    "start_date": "2013-01-01",
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "FIJI",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "Temporal",
     "start_date": "1971-01-01",
-    "end_date": "2024-12-28"
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "FRANCE",
-    "region": "EURO",
+    "region": "Europe, Middle East & North Africa",
     "dataType": "Temporal",
     "start_date": "2008-01-01",
-    "end_date": "2025-03-31"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "FRENCH GUIANA",
-    "region": "PAHO",
+    "region": "South America",
     "dataType": "Temporal",
     "start_date": "1973-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "FRENCH POLYNESIA",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "Temporal",
     "start_date": "1979-01-01",
-    "end_date": "2024-12-28"
+    "end_date": "2026-08-31"
+  },
+  {
+    "adm_0_name": "GABON",
+    "region": "Sub-Saharan Africa",
+    "dataType": "Temporal",
+    "start_date": "2007-01-01",
+    "end_date": "2024-12-31"
   },
   {
     "adm_0_name": "GHANA",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Temporal",
-    "start_date": "2024-01-01",
-    "end_date": "2025-03-31"
+    "start_date": "2018-01-01",
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "GRENADA",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Temporal",
     "start_date": "1969-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "GUADELOUPE",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Temporal",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "GUAM",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "Temporal",
     "start_date": "1983-01-01",
-    "end_date": "2024-12-28"
+    "end_date": "2025-12-31"
   },
   {
     "adm_0_name": "GUATEMALA",
-    "region": "PAHO",
+    "region": "North & Central America",
     "dataType": "Temporal",
     "start_date": "1978-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "GUINEA",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Temporal",
-    "start_date": "2024-01-01",
-    "end_date": "2024-07-31"
+    "start_date": "2023-01-01",
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "GUYANA",
-    "region": "PAHO",
+    "region": "South America",
     "dataType": "Temporal",
     "start_date": "1978-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "HAITI",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Temporal",
     "start_date": "1972-01-01",
-    "end_date": "2022-12-31"
+    "end_date": "2023-12-31"
   },
   {
     "adm_0_name": "HONDURAS",
-    "region": "PAHO",
+    "region": "North & Central America",
     "dataType": "Temporal",
     "start_date": "1978-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "HONG KONG",
-    "region": "WPRO",
+    "region": "East & Southeast Asia",
     "dataType": "Temporal",
     "start_date": "1994-01-01",
-    "end_date": "2025-03-31"
+    "end_date": "2025-12-31"
   },
   {
     "adm_0_name": "INDIA",
-    "region": "SEARO",
+    "region": "South Asia",
     "dataType": "Temporal",
     "start_date": "1991-01-01",
-    "end_date": "2025-01-31"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "INDONESIA",
-    "region": "SEARO",
+    "region": "East & Southeast Asia",
     "dataType": "Temporal",
     "start_date": "1968-01-01",
-    "end_date": "2024-10-31"
+    "end_date": "2026-09-30"
+  },
+  {
+    "adm_0_name": "IRAN (ISLAMIC REPUBLIC OF)",
+    "region": "South Asia",
+    "dataType": "Temporal",
+    "start_date": "2024-01-01",
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "ITALY",
-    "region": "EURO",
+    "region": "Europe, Middle East & North Africa",
     "dataType": "Temporal",
     "start_date": "2008-01-01",
-    "end_date": "2025-03-31"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "JAMAICA",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Temporal",
     "start_date": "1960-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "JAPAN",
-    "region": "WPRO",
+    "region": "East & Southeast Asia",
     "dataType": "Temporal",
     "start_date": "1999-01-01",
-    "end_date": "2019-12-31"
+    "end_date": "2024-12-31"
   },
   {
     "adm_0_name": "KENYA",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Temporal",
-    "start_date": "2024-01-01",
-    "end_date": "2025-02-28"
+    "start_date": "2012-12-30",
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "KIRIBATI",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "Temporal",
     "start_date": "1979-01-01",
-    "end_date": "2024-12-28"
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "LAO PEOPLE'S DEMOCRATIC REPUBLIC",
-    "region": "WPRO",
+    "region": "East & Southeast Asia",
     "dataType": "Temporal",
     "start_date": "1979-01-01",
-    "end_date": "2025-03-31"
+    "end_date": "2026-10-31"
+  },
+  {
+    "adm_0_name": "LIBERIA",
+    "region": "Sub-Saharan Africa",
+    "dataType": "Temporal",
+    "start_date": "2024-01-01",
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "MACAU",
-    "region": "WPRO",
+    "region": "East & Southeast Asia",
     "dataType": "Temporal",
     "start_date": "2000-01-01",
-    "end_date": "2018-12-31"
+    "end_date": "2024-12-31"
+  },
+  {
+    "adm_0_name": "MADAGASCAR",
+    "region": "Sub-Saharan Africa",
+    "dataType": "Temporal",
+    "start_date": "2006-01-01",
+    "end_date": "2024-06-30"
   },
   {
     "adm_0_name": "MALAYSIA",
-    "region": "WPRO",
+    "region": "East & Southeast Asia",
     "dataType": "Temporal",
     "start_date": "1963-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "MALDIVES",
-    "region": "SEARO",
+    "region": "South Asia",
     "dataType": "Temporal",
     "start_date": "1985-01-01",
-    "end_date": "2025-03-31"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "MALI",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Temporal",
-    "start_date": "2024-01-01",
-    "end_date": "2025-03-31"
+    "start_date": "2008-01-01",
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "MARSHALL ISLANDS",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "Temporal",
     "start_date": "1989-01-01",
-    "end_date": "2024-12-28"
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "MARTINIQUE",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Temporal",
     "start_date": "1975-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "MAURITANIA",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Temporal",
-    "start_date": "2023-01-01",
-    "end_date": "2025-03-31"
+    "start_date": "2017-01-01",
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "MAURITIUS",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Temporal",
-    "start_date": "2023-12-01",
-    "end_date": "2025-03-31"
+    "start_date": "2009-01-01",
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "MAYOTTE",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Temporal",
-    "start_date": "2024-01-01",
-    "end_date": "2024-10-31"
+    "start_date": "2010-01-01",
+    "end_date": "2025-11-30"
   },
   {
     "adm_0_name": "MEXICO",
-    "region": "PAHO",
+    "region": "North & Central America",
     "dataType": "Temporal",
     "start_date": "1971-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "MICRONESIA (FEDERATED STATES OF)",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "Temporal",
-    "start_date": "1993-01-01",
-    "end_date": "2024-12-28"
-  },
-  {
-    "adm_0_name": "MONGOLIA",
-    "dataType": "Temporal",
-    "start_date": "2000-01-01",
-    "end_date": "2015-12-31"
+    "start_date": "1990-01-01",
+    "end_date": "2026-06-30"
   },
   {
     "adm_0_name": "MONTSERRAT",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Temporal",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
+  },
+  {
+    "adm_0_name": "MOZAMBIQUE",
+    "region": "Sub-Saharan Africa",
+    "dataType": "Temporal",
+    "start_date": "2015-01-01",
+    "end_date": "2024-06-30"
   },
   {
     "adm_0_name": "MYANMAR",
-    "region": "SEARO",
+    "region": "East & Southeast Asia",
     "dataType": "Temporal",
     "start_date": "1970-01-01",
-    "end_date": "2025-02-28"
+    "end_date": "2026-09-30"
   },
   {
     "adm_0_name": "NAURU",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "Temporal",
     "start_date": "1979-01-01",
-    "end_date": "2024-12-28"
+    "end_date": "2026-06-30"
   },
   {
     "adm_0_name": "NEPAL",
-    "region": "SEARO",
+    "region": "South Asia",
     "dataType": "Temporal",
     "start_date": "1985-01-01",
-    "end_date": "2025-03-31"
+    "end_date": "2026-11-30"
   },
   {
     "adm_0_name": "NEW CALEDONIA",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "Temporal",
     "start_date": "1979-01-01",
-    "end_date": "2024-12-28"
-  },
-  {
-    "adm_0_name": "NEW ZEALAND",
-    "dataType": "Temporal",
-    "start_date": "1988-01-01",
-    "end_date": "2024-12-28"
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "NICARAGUA",
-    "region": "PAHO",
+    "region": "North & Central America",
     "dataType": "Temporal",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "NIGER",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Temporal",
-    "start_date": "2024-01-01",
-    "end_date": "2025-03-31"
+    "start_date": "2022-01-01",
+    "end_date": "2026-10-31"
+  },
+  {
+    "adm_0_name": "NIGERIA",
+    "region": "Sub-Saharan Africa",
+    "dataType": "Temporal",
+    "start_date": "2014-01-01",
+    "end_date": "2023-12-31"
   },
   {
     "adm_0_name": "NIUE",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "Temporal",
     "start_date": "1979-01-01",
     "end_date": "2024-12-28"
   },
   {
     "adm_0_name": "NORTHERN MARIANA ISLANDS",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "Temporal",
     "start_date": "1992-01-01",
-    "end_date": "2024-12-28"
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "OMAN",
-    "region": "EMRO",
+    "region": "Europe, Middle East & North Africa",
     "dataType": "Temporal",
     "start_date": "2001-01-01",
     "end_date": "2023-12-31"
   },
   {
     "adm_0_name": "PAKISTAN",
-    "region": "EMRO",
+    "region": "South Asia",
     "dataType": "Temporal",
     "start_date": "1994-01-01",
-    "end_date": "2025-01-31"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "PALAU",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "Temporal",
     "start_date": "1988-01-01",
-    "end_date": "2024-12-28"
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "PANAMA",
-    "region": "PAHO",
+    "region": "North & Central America",
     "dataType": "Temporal",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "PAPUA NEW GUINEA",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "Temporal",
     "start_date": "1981-01-01",
     "end_date": "2024-12-28"
   },
   {
     "adm_0_name": "PARAGUAY",
-    "region": "PAHO",
+    "region": "South America",
     "dataType": "Temporal",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "PERU",
-    "region": "PAHO",
+    "region": "South America",
     "dataType": "Temporal",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "PHILIPPINES",
-    "region": "WPRO",
+    "region": "East & Southeast Asia",
     "dataType": "Temporal",
     "start_date": "1955-01-01",
-    "end_date": "2023-11-25"
+    "end_date": "2023-12-31"
   },
   {
-    "adm_0_name": "PITCAIRN",
-    "region": "WPRO",
+    "adm_0_name": "PORTUGAL",
+    "region": "Europe, Middle East & North Africa",
     "dataType": "Temporal",
-    "start_date": "2000-01-01",
-    "end_date": "2024-12-28"
+    "start_date": "2012-01-01",
+    "end_date": "2025-12-31"
   },
   {
     "adm_0_name": "PUERTO RICO",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Temporal",
     "start_date": "1960-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "REUNION",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Temporal",
-    "start_date": "2024-01-01",
-    "end_date": "2025-01-31"
+    "start_date": "2004-01-01",
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "SAINT BARTHELEMY",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Temporal",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "SAINT KITTS AND NEVIS",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Temporal",
     "start_date": "1960-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "SAINT LUCIA",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Temporal",
     "start_date": "1960-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "SAINT MARTIN",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Temporal",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "SAINT VINCENT AND THE GRENADINES",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Temporal",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "SAMOA",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "Temporal",
     "start_date": "1979-01-01",
-    "end_date": "2024-12-28"
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "SAO TOME AND PRINCIPE",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Temporal",
-    "start_date": "2023-04-01",
-    "end_date": "2025-03-31"
+    "start_date": "2022-01-01",
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "SAUDI ARABIA",
-    "region": "EMRO",
+    "region": "Europe, Middle East & North Africa",
     "dataType": "Temporal",
     "start_date": "1990-01-01",
-    "end_date": "2024-08-31"
+    "end_date": "2024-12-31"
   },
   {
     "adm_0_name": "SENEGAL",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Temporal",
-    "start_date": "2024-01-01",
-    "end_date": "2025-03-31"
+    "start_date": "1990-01-01",
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "SEYCHELLES",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Temporal",
-    "start_date": "2023-01-01",
-    "end_date": "2025-03-31"
+    "start_date": "2016-01-01",
+    "end_date": "2026-08-31"
+  },
+  {
+    "adm_0_name": "SIERRA LEONE",
+    "region": "Sub-Saharan Africa",
+    "dataType": "Temporal",
+    "start_date": "2024-01-01",
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "SINGAPORE",
-    "region": "WPRO",
+    "region": "East & Southeast Asia",
     "dataType": "Temporal",
     "start_date": "1960-01-01",
-    "end_date": "2025-03-31"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "SINT MAARTEN",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Temporal",
     "start_date": "2004-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "SOLOMON ISLANDS",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "Temporal",
-    "start_date": "1991-01-01",
-    "end_date": "2024-12-28"
+    "start_date": "1990-01-01",
+    "end_date": "2026-08-31"
+  },
+  {
+    "adm_0_name": "SOMALIA",
+    "region": "Sub-Saharan Africa",
+    "dataType": "Temporal",
+    "start_date": "2011-01-01",
+    "end_date": "2022-12-31"
+  },
+  {
+    "adm_0_name": "SOUTH SUDAN",
+    "region": "Sub-Saharan Africa",
+    "dataType": "Temporal",
+    "start_date": "2014-01-01",
+    "end_date": "2024-06-30"
   },
   {
     "adm_0_name": "SPAIN",
-    "region": "EURO",
+    "region": "Europe, Middle East & North Africa",
     "dataType": "Temporal",
     "start_date": "2008-01-01",
-    "end_date": "2025-03-31"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "SRI LANKA",
-    "region": "SEARO",
+    "region": "South Asia",
     "dataType": "Temporal",
     "start_date": "1965-01-01",
-    "end_date": "2024-08-31"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "SUDAN",
-    "region": "EMRO",
+    "region": "Europe, Middle East & North Africa",
     "dataType": "Temporal",
-    "start_date": "2019-07-28",
-    "end_date": "2025-03-31"
+    "start_date": "2005-01-01",
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "SURINAME",
-    "region": "PAHO",
+    "region": "South America",
     "dataType": "Temporal",
     "start_date": "1978-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "TAIWAN",
-    "region": "WPRO",
+    "region": "East & Southeast Asia",
     "dataType": "Temporal",
     "start_date": "1990-01-01",
     "end_date": "2024-12-28"
   },
   {
     "adm_0_name": "THAILAND",
-    "region": "SEARO",
+    "region": "East & Southeast Asia",
     "dataType": "Temporal",
     "start_date": "1958-01-01",
-    "end_date": "2025-03-31"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "TIMOR-LESTE",
-    "region": "SEARO",
+    "region": "East & Southeast Asia",
     "dataType": "Temporal",
     "start_date": "1985-01-01",
-    "end_date": "2024-10-31"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "TOGO",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Temporal",
-    "start_date": "2023-09-01",
-    "end_date": "2025-03-31"
+    "start_date": "2023-01-01",
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "TOKELAU",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "Temporal",
     "start_date": "1982-01-01",
-    "end_date": "2024-12-28"
+    "end_date": "2026-07-31"
   },
   {
     "adm_0_name": "TONGA",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "Temporal",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-28"
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "TRINIDAD AND TOBAGO",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Temporal",
     "start_date": "1978-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "TURKS AND CAICOS ISLANDS",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Temporal",
     "start_date": "1974-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "TUVALU",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "Temporal",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-28"
+    "end_date": "2026-07-31"
   },
   {
     "adm_0_name": "UNITED REPUBLIC OF TANZANIA",
-    "region": "AFRO",
+    "region": "Sub-Saharan Africa",
     "dataType": "Temporal",
-    "start_date": "2024-01-01",
-    "end_date": "2025-03-31"
+    "start_date": "2013-01-01",
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "UNITED STATES OF AMERICA",
-    "region": "PAHO",
+    "region": "North & Central America",
     "dataType": "Temporal",
     "start_date": "1924-01-20",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "URUGUAY",
-    "region": "PAHO",
+    "region": "South America",
     "dataType": "Temporal",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "VANUATU",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "Temporal",
     "start_date": "1979-01-01",
-    "end_date": "2024-12-28"
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "VENEZUELA",
-    "region": "PAHO",
+    "region": "South America",
     "dataType": "Temporal",
     "start_date": "1960-01-01",
-    "end_date": "2023-12-30"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "VIET NAM",
-    "region": "WPRO",
+    "region": "East & Southeast Asia",
     "dataType": "Temporal",
     "start_date": "1960-01-01",
-    "end_date": "2025-03-31"
+    "end_date": "2026-10-31"
   },
   {
     "adm_0_name": "VIRGIN ISLANDS (UK)",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Temporal",
     "start_date": "1960-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "VIRGIN ISLANDS (US)",
-    "region": "PAHO",
+    "region": "Caribbean",
     "dataType": "Temporal",
     "start_date": "1980-01-01",
-    "end_date": "2024-12-31"
+    "end_date": "2026-01-03"
   },
   {
     "adm_0_name": "WALLIS AND FUTUNA",
-    "region": "WPRO",
+    "region": "Pacific Islands",
     "dataType": "Temporal",
-    "start_date": "1991-01-01",
-    "end_date": "2024-12-28"
+    "start_date": "1990-01-01",
+    "end_date": "2026-08-31"
   },
   {
     "adm_0_name": "YEMEN",
-    "region": "EMRO",
+    "region": "Europe, Middle East & North Africa",
     "dataType": "Temporal",
     "start_date": "2015-01-01",
-    "end_date": "2024-07-27"
+    "end_date": "2024-12-31"
   }
 ]

@@ -57,7 +57,7 @@
   "distribution": {
     "@type": "DataDownload",
     "contentUrl": "https://doi.org/10.6084/m9.figshare.24468397",
-    "dateModified": "2023-11-07"
+    "dateModified": "2026-12-10"
   },
   "funding": {
     "@type": "MonetaryGrant",
@@ -79,7 +79,7 @@
   "temporalCoverage": {
     "@type": "TemporalInterval",
     "startDate": "1924-01-20",
-    "endDate": "2025-04-30"
+    "endDate": "2026-11-30"
   },
   "_meta": {
     "username": "ahyoung-lim",

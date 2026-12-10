@@ -128,13 +128,34 @@ img.no-shadow {
     transform: translateY(0); /* "Press down" effect */
 }
 
+/* Full-data download buttons: one column of equal-width buttons with small, even gaps.
+   The R and Markdown wrappers around each button are flattened so the links line up. */
+#global-download-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 460px;
+  margin: 12px 0 8px;
+}
+#global-download-buttons .cell,
+#global-download-buttons .cell-output-display,
+#global-download-buttons p {
+  display: contents;
+}
+#global-download-buttons a {
+  display: block;
+}
 #global-download-buttons .btn {
-  font-size: 1rem !important;
-  padding: 0.25rem 0.5rem !important;
-  min-width: 120px !important;
-  height: auto !important;
-  line-height: 1.2 !important;
-  background-color: #06365d; /* Your primary brand green for buttons */
+  width: 100%;
+  margin: 0;
+  height: auto;
+  padding: 10px 16px;
+  border: 0;
+  text-align: left;
+  font-family: "Open Sans", sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  background-color: #065D10; /* brand green, same as the other buttons */
 }
 
 
@@ -259,4 +280,132 @@ input[type="date"] {
   font-size: 12px;  /* smaller size */
 }
 
+/* Message shown where the preview table and charts will appear, before any data is selected */
+.empty-state {
+  color: #5f6b76;
+  font-size: 14px;
+  text-align: center;
+  border: 1px dashed #e3e7eb;
+  border-radius: 8px;
+  padding: 20px 10px;
+  margin: 8px 0 16px;
+  background: #fff;
+}
+.empty-state[hidden] {
+  display: none;
+}
 
+
+
+/* Light animation: page content fades in once on load. Off when the
+   reader asks the system for reduced motion. */
+@keyframes od-fade-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: none; }
+}
+#quarto-document-content > * {
+  /* "backwards" so nothing is kept after the fade ends: a kept transform would move fixed-position
+     elements such as the heatmap tooltip in some browsers */
+  animation: od-fade-in 0.35s ease-out backwards;
+}
+#quarto-document-content > *:nth-child(2) { animation-delay: 0.05s; }
+#quarto-document-content > *:nth-child(3) { animation-delay: 0.10s; }
+#quarto-document-content > *:nth-child(n+4) { animation-delay: 0.15s; }
+@media (prefers-reduced-motion: reduce) {
+  #quarto-document-content > * { animation: none; }
+}
+
+/* Suggested citations: all in one light box, so they are set apart from the text around them */
+.citation-box {
+  border: 1px solid #e3e7eb;
+  border-radius: 8px;
+  padding: 10px 14px;
+  margin: 0 0 12px;
+  background: #fff;
+}
+.citation-box p {
+  margin: 0;
+}
+.citation-box p + p {
+  margin-top: 10px;
+}
+
+/* Temporary announcement at the top of Home (remove a few months after the release) */
+.od-announce {
+  border: 1px solid #9cc9a3;
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin: 0 0 20px;
+  background: #e7f1e8;
+  color: #0b3d13;
+  font-size: 15.5px;
+}
+.od-announce a {
+  color: #065D10;
+  font-weight: 700;
+}
+.od-new {
+  display: inline-block;
+  background: #065D10;
+  color: #fff;
+  font-weight: 700;
+  font-size: 13px;
+  padding: 1px 8px;
+  border-radius: 10px;
+  margin-right: 6px;
+}
+/* Text still to be added (placeholders) */
+.ph {
+  display: inline-block;
+  border: 1px dashed #5f6b76;
+  border-radius: 4px;
+  padding: 0 6px;
+  color: #5f6b76;
+  font-size: 14px;
+}
+.citation-box p + p strong:only-child {
+  display: inline-block;
+  margin-top: 8px;
+}
+
+/* Country picker (Select2): match the Region field (site theme) in height, border, corners and font.
+   "body" makes these rules win over the Select2 stylesheet, which the pages load later. */
+body .select2-container--default .select2-selection--multiple,
+body .select2-container--default .select2-selection--single {
+  min-height: 40px;
+  border: 1px solid #dee2e6;
+  border-radius: 4.25px;
+  padding: 4px 8px;
+  font-family: "Open Sans", sans-serif;
+  color: #212529;
+}
+body .select2-container--default.select2-container--focus .select2-selection--multiple,
+body .select2-container--default.select2-container--open .select2-selection--multiple {
+  border: 1px solid #a9b4be;
+}
+body .select2-container--default .select2-search--inline .select2-search__field,
+body .select2-results__option {
+  font-family: "Open Sans", sans-serif;
+  font-size: inherit;
+  color: #212529;
+}
+body .select2-container--default .select2-search--inline .select2-search__field {
+  margin-top: 4px;
+  height: 26px;
+}
+
+/* Raw data explorer: the filtered download is the main action (filled green);
+   preview is an outline button in the same green */
+#quarto-document-content #filterBtn {
+  background-color: #fff;
+  color: #065D10;
+  border: 1.5px solid #065D10;
+}
+#quarto-document-content #filterBtn:hover {
+  background-color: #e7f1e8;
+}
+#quarto-document-content #downloadBtn {
+  background-color: #065D10;
+  color: #fff;
+  font-weight: 700;
+}

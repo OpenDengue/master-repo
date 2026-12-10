@@ -1,8 +1,12 @@
 rm(list = ls())
 
-dropbox_path <- "C:/Users/AhyoungLim/Dropbox/WORK/OpenDengue/11_DENData/"
-git_path <- "C:/Users/AhyoungLim/Dropbox/WORK/OpenDengue/master-repo-alim/master-repo/"
-dev_path <- "C:/Users/AhyoungLim/Dropbox/WORK/OpenDengue/OpenDengue-Dev/"
+# Paths (dropbox_path, git_path, dev_path, dev_version_path) and the release
+# version come from the shared release settings in OpenDengue-Dev.
+source(file.path(
+  Sys.getenv("OD_ROOT", "C:/Users/AhyoungLim/Dropbox/WORK/OpenDengue/"),
+  "OpenDengue-Dev/release_config.R"
+))
+library(odtools)
 
 # Snapshot date stamped onto every input/output filename for this run.
 # Set this ONCE per data snapshot so that running different sections on
@@ -11,8 +15,11 @@ dev_path <- "C:/Users/AhyoungLim/Dropbox/WORK/OpenDengue/OpenDengue-Dev/"
 # across dates). Leave run_date = "" to fall back to the current system date.
 run_date <- "" # must match the masterDB_<run_date>.csv on disk (used only when release = FALSE)
 today <- if (nzchar(run_date)) run_date else gsub("-", "_", Sys.Date())
-version <- "V1.3.1"
 release <- TRUE
+# TRUE: stop after the geomatching (open_dengue_<v>/output/od_geomatched.csv is
+# written), before the double count protocol and the extracts, so that the
+# matching can be checked first
+stop_after_geomatch <- TRUE
 
 # extract filenames: <type>_extract_V1_3_1.csv for a release, with the run date appended otherwise
 extract_suffix <- paste0(gsub(".", "_", version, fixed = TRUE), if (release) "" else paste0("_", today))
@@ -229,6 +236,11 @@ a2_match <- find_similar(a2c)
 head(a2_match, n = 20)
 # ! no obvious mismatches
 od$adm_2_name[which(od$adm_1_name == "ENTRE RIOS" & od$adm_2_name == "FEDERAL")] <- "FEDERACION"
+# Colombia (added in V1.4): the V1.4 sources (SIVIGILA, PAHO) write two
+# departments differently from the earlier releases; the earlier names are used
+# so that the Colombia lookups below apply to their municipalities
+od$adm_1_name[which(od$adm_0_name == "COLOMBIA" & od$adm_1_name == "LA GUAJIRA" & !is.na(od$adm_2_name))] <- "GUAJIRA"
+od$adm_1_name[which(od$adm_0_name == "COLOMBIA" & od$adm_1_name == "ARCHIPIELAGO DE SAN ANDRES")] <- "SAN ANDRES"
 # od$adm_2_name[which(od$adm_0_name == "COLOMBIA")] <- gsub(" \\(CD\\)", "", od$adm_2_name[od$adm_0_name == "COLOMBIA"])
 
 # Fill province (adm_1) for Nepal district-only rows: some sources report the
@@ -305,8 +317,15 @@ for (i in 1:nrow(od_dates)) {
 
 start_year <- year(min(as.Date(od_dates$calendar_start_date)))
 end_year <- year(max(as.Date(od_dates$calendar_start_date)))
-source(paste0(git_path, "scripts/Standard_weekly_dates.R"))
-std_dates <- get_std_wdates(start_year, end_year)
+# standard weekly calendar (one row per CDC epiweek)
+std_dates <- weekly_calendar(start_year, end_year)
+std_dates <- data.frame(
+  year = std_dates$Year,
+  week = std_dates$week,
+  std_start_date = as.character(std_dates$calendar_start_date),
+  std_end_date = as.character(std_dates$calendar_end_date),
+  std_date = paste0(std_dates$calendar_start_date, "_", std_dates$calendar_end_date)
+)
 
 od_dates <- merge(
   od_dates,
@@ -323,8 +342,13 @@ nrow(od_dates)
 od <- od %>%
   mutate(calendar_end_date = ifelse(adm_0_name == "TAIWAN" & T_res == "Week", as.character(ymd(calendar_start_date) + 6), calendar_end_date))
 
-# add year column
+# add year column: calendar year for monthly and yearly records, epi-year
+# for weekly records. Week 1 can start on 29, 30 or 31 December; it belongs
+# to the next year (up to V1.3.1 it took the calendar year of its start date).
 od$Year <- year(as.Date(od$calendar_start_date))
+is_week <- od$T_res == "Week"
+od$Year[is_week] <- epiyear(as.Date(od$calendar_start_date[is_week]))
+rm(is_week)
 
 
 # add single location identifier
@@ -420,6 +444,8 @@ od_match$NAME_A2[
 od_match$NAME_A2[
   od_match$NAME_A2 == "GRL. JOSE DE SAN MARTIN"
 ] <- "GENERAL JOSE DE SAN MARTI"
+# Ciudad Autonoma de Buenos Aires (PAHO dashboard, added in V1.4)
+od_match$NAME_A1[od_match$NAME_A0 == "ARG" & od_match$NAME_A1 %in% "CABA"] <- "BUENOS AIRES D.F."
 
 # Australia
 od_match$NAME_A1[od_match$description == "AUSTRALIA, TAS"] <- "TASMANIA"
@@ -747,10 +773,36 @@ od_match$NAME_A1[
   od_match$NAME_A1 == "REGION AUTONOMA DEL ATLANTICO SUR"
 ] <- "ATLANTICO SUR"
 od_match$NAME_A1[od_match$NAME_A1 == "ZELAYA CENTRAL"] <- "ATLANTICO SUR"
+# Las Minas is a health region (SILAIS) of the North Caribbean Coast
+# Autonomous Region (added in V1.4)
+od_match$NAME_A1[od_match$NAME_A0 == "NIC" & od_match$NAME_A1 %in% "LAS MINAS"] <- "ATLANTICO NORTE"
 
 # Panama
 od_match$NAME_A1[od_match$NAME_A1 == "KUNA YALA"] <- "COMARCA DE SAN BLAS"
 od_match$NAME_A1[od_match$NAME_A1 == "NGOBE BUGLE"] <- "BOCAS DEL TORO"
+# (the health regions of the PAHO dashboard are added back to Panama province
+# in OpenDengue-Dev/open_dengue_1.4/scripts/PAHO_subnational.R)
+
+# Honduras (PAHO dashboard, added in V1.4)
+od_match$NAME_A1[od_match$NAME_A0 == "HND" & od_match$NAME_A1 %in% "EL PARAISO"] <- "PARAISO"
+od_match$NAME_A1[od_match$NAME_A0 == "HND" & od_match$NAME_A1 %in% "ISLAS DE LA BAHIA"] <- "ISLAS DE BAHIA"
+
+# Paraguay (PAHO dashboard, added in V1.4). Asuncion is an Admin2 unit of
+# Central in GAUL (2011); San Pedro Norte and Sur are health regions of San Pedro
+asu <- od_match$NAME_A0 == "PRY" & od_match$NAME_A1 %in% "ASUNCION" & is.na(od_match$NAME_A2)
+od_match$NAME_A2[asu] <- "ASUNCION"
+od_match$NAME_A1[asu] <- "CENTRAL"
+rm(asu)
+od_match$NAME_A1[od_match$NAME_A0 == "PRY" & od_match$NAME_A1 %in% "PTE. HAYES"] <- "PRESIDENTE HAYES"
+od_match$NAME_A1[od_match$NAME_A0 == "PRY" & od_match$NAME_A1 %in% c("SAN PEDRO NOR", "SAN PEDRO SUR")] <- "SAN PEDRO"
+
+# Venezuela (PAHO dashboard, added in V1.4): La Guaira is the state called
+# Vargas until 2019
+od_match$NAME_A1[od_match$NAME_A0 == "VEN" & od_match$NAME_A1 %in% "LA GUAIRA"] <- "VARGAS"
+
+# Portugal, Madeira (WHO dashboard, added in V1.4): GAUL (2011) has no unit for
+# Madeira, so the rows get the code of Portugal; adm_1_name stays MADEIRA
+od_match$NAME_A1[od_match$NAME_A0 == "PRT" & od_match$NAME_A1 %in% "MADEIRA"] <- NA
 
 
 # Pakistan
@@ -1556,6 +1608,18 @@ od_match$NAME_A1[
   od_match$description == "THAILAND, PRACHUAP KHILIKHAN"
 ] <- "PRACHUAP KHIRI KHAN"
 
+# Places of the PAHO subnational and Thailand DDS files added in V1.4 whose
+# names do not match Natural Earth (same matches as for GAUL above):
+# abbreviations, a renamed state (La Guaira, formerly Vargas) and health
+# regions (San Pedro Norte and Sur are health regions of San Pedro; Las Minas
+# is a health region (SILAIS) of the North Caribbean Coast)
+od_match$NAME_A1[od_match$NAME_A0 == "ARG" & od_match$NAME_A1 %in% "CABA"] <- "CIUDAD DE BUENOS AIRES"
+od_match$NAME_A1[od_match$NAME_A0 == "NIC" & od_match$NAME_A1 %in% "LAS MINAS"] <- "ATLANTICO NORTE"
+od_match$NAME_A1[od_match$NAME_A0 == "PRY" & od_match$NAME_A1 %in% "PTE. HAYES"] <- "PRESIDENTE HAYES"
+od_match$NAME_A1[od_match$NAME_A0 == "PRY" & od_match$NAME_A1 %in% c("SAN PEDRO NOR", "SAN PEDRO SUR")] <- "SAN PEDRO"
+od_match$NAME_A1[od_match$description == "THAILAND, P.NAKHON S.AYUTTHAYA"] <- "PHRA NAKHON SI AYUTTHAYA"
+od_match$NAME_A1[od_match$NAME_A0 == "VEN" & od_match$NAME_A1 %in% "LA GUAIRA"] <- "VARGAS"
+
 # Timor-Leste
 od_match$NAME_A1[od_match$description == "TIMOR-LESTE, OECUSSI"] <- "AMBENO"
 
@@ -1654,10 +1718,13 @@ rm(
       "od",
       "git_path",
       "dev_path",
+      "dev_version_path",
       "dropbox_path",
       "today",
       "version",
       "release",
+      "extract_suffix", # used for the extract file names below
+      "stop_after_geomatch",
       "filename_fd",
       "filename_sd",
       "filename_md"
@@ -1665,11 +1732,28 @@ rm(
   )
 )
 
-write.csv(od, paste0(dev_path, "open_dengue_1.3/output/od_geomatched.csv"), row.names = F)
+# Every row must have a GAUL code and a Natural Earth code; the run stops
+# otherwise (in every run, whatever stop_after_geomatch is)
+no_code <- is.na(od$FAO_GAUL_code) | is.na(od$RNE_iso_code)
+if (any(no_code)) {
+  cat("rows without FAO_GAUL_code:", sum(is.na(od$FAO_GAUL_code)),
+      "| rows without RNE_iso_code:", sum(is.na(od$RNE_iso_code)), "\n")
+  print(unique(od[no_code, c("adm_0_name", "adm_1_name", "adm_2_name", "FAO_GAUL_code", "RNE_iso_code")]))
+  stop("Rows without a GAUL or Natural Earth code: add a name match above")
+}
+rm(no_code)
+
+write.csv(od, paste0(dev_version_path, "output/od_geomatched.csv"), row.names = F)
 gc()
 
+if (stop_after_geomatch) {
+  cat("rows without FAO_GAUL_code:", sum(is.na(od$FAO_GAUL_code)), "\n")
+  print(unique(od[is.na(od$FAO_GAUL_code), c("adm_0_name", "adm_1_name", "adm_2_name")]))
+  stop("Stopped after the geomatching (stop_after_geomatch = TRUE): check od_geomatched.csv, then set it to FALSE")
+}
+
 # DOUBLE COUNT PROTOCOL  =============================================================
-od <- read.csv(paste0(dev_path, "open_dengue_1.3/output/od_geomatched.csv"))
+od <- read.csv(paste0(dev_version_path, "output/od_geomatched.csv"))
 
 bra <- read.csv(
   paste0(dev_path, "open_dengue_1.3/output/Brazil_adm2_2001_2024.csv")
@@ -1996,12 +2080,12 @@ write.csv(meta_public, filename_sd, row.names = F)
 od <- od %>% select(-(rowid:diff))
 
 
-write.csv(od, paste0(dev_path, "open_dengue_1.3/output/od_duplicate_removed.csv"), row.names = F)
+write.csv(od, paste0(dev_version_path, "output/od_duplicate_removed.csv"), row.names = F)
 # #
 
 # EXTRACT builders ===========================================
 
-od <- read.csv(paste0(dev_path, "open_dengue_1.3/output/od_duplicate_removed.csv"))
+od <- read.csv(paste0(dev_version_path, "output/od_duplicate_removed.csv"))
 unique(od$adm_0_name)
 od <- od %>%
   filter(!adm_0_name %in% c("CANADA", "MONGOLIA", "NEW ZEALAND", "PITCAIRN"))
