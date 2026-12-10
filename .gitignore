@@ -19,6 +19,9 @@ data/releases/V1.3/Temporal_extract_V1_3.csv
 data/releases/V1.3.1/National_extract_V1_3_1.csv
 data/releases/V1.3.1/Spatial_extract_V1_3_1.csv
 data/releases/V1.3.1/Temporal_extract_V1_3_1.csv
+data/releases/V1.4/National_extract_V1_4.csv
+data/releases/V1.4/Spatial_extract_V1_4.csv
+data/releases/V1.4/Temporal_extract_V1_4.csv
 
 /.quarto/
 /_site/

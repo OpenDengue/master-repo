@@ -4,17 +4,27 @@ showtext_auto()
 font_add_google("Open Sans")
 
 # setwd("C:/Users/AhyoungLim/Dropbox/WORK/OpenDengue/11_DENData")
-git_path <- "C:/Users/AhyoungLim/Dropbox/WORK/OpenDengue/master-repo-alim/master-repo/"
+# git_path and the release version come from the shared release settings in
+# OpenDengue-Dev. Year_checker() comes from the odtools package.
+source(file.path(
+  Sys.getenv("OD_ROOT", "C:/Users/AhyoungLim/Dropbox/WORK/OpenDengue/"),
+  "OpenDengue-Dev/release_config.R"
+))
+library(odtools)
 today <- gsub("-", "_", Sys.Date())
-version <- "V1.3"
-source(paste0(git_path, "scripts/Year_checker.R"))
+# Figures show the years up to the last complete year; later years hold
+# partial data (for example 2026 in V1.4, from the WHO dashboards only).
+last_full_year <- 2025 # CHECK each release: last complete year of the release data
+# The html figures are self-contained; the libraries that saveWidget() writes
+# while it builds them go to a temporary folder, not to assets/figure/
+widget_lib <- file.path(tempdir(), "lib")
 
 # DATA ====================================================
-S_data <- read.csv(paste0(git_path, "data/releases/V1.3/Spatial_extract_V1_3.csv")) %>%
+S_data <- read.csv(paste0(git_path, "data/releases/", version, "/Spatial_extract_", version_file, ".csv")) %>%
   filter(adm_0_name != "CANADA") %>%
   Year_checker()
 
-T_data <- read.csv(paste0(git_path, "data/releases/V1.3/Temporal_extract_V1_3.csv")) %>%
+T_data <- read.csv(paste0(git_path, "data/releases/", version, "/Temporal_extract_", version_file, ".csv")) %>%
   filter(adm_0_name != "CANADA") %>%
   Year_checker()
 
@@ -278,8 +288,8 @@ heatmap_base <- function(data, region_name, type, subregion = FALSE) {
 # interactive
 
 
-PAHO_temp <- heatmap_base(dt_heatmap[!dt_heatmap$Year == 2023, ], "Americas", "temporal", subregion = FALSE) + xlab(NULL) + ylab(NULL)
-ASIA_temp <- heatmap_base(dt_heatmap, "Asia", "temporal", subregion = FALSE) + xlab(NULL) + ylab(NULL)
+PAHO_temp <- heatmap_base(dt_heatmap[dt_heatmap$Year <= last_full_year, ], "Americas", "temporal", subregion = FALSE) + xlab(NULL) + ylab(NULL)
+ASIA_temp <- heatmap_base(dt_heatmap[dt_heatmap$Year <= last_full_year, ], "Asia", "temporal", subregion = FALSE) + xlab(NULL) + ylab(NULL)
 
 
 # annotations
@@ -320,12 +330,12 @@ p <- subplot(style(p1, showlegend = F), p2, nrows = 1, margin = 0.08) %>%
     title = "Best temporal resolution available"
   )
 
-saveWidget(p, paste0(git_path, "assets/figure/heatmap_temporal_", today, ".html"), selfcontained = T, libdir = "lib")
+saveWidget(p, paste0(git_path, "assets/figure/heatmap_temporal_", today, ".html"), selfcontained = T, libdir = widget_lib)
 
 plyr::count(dt_heatmap$T_res_nm)
 
 # static image
-PAHO_temp <- heatmap_base(dt_heatmap[!dt_heatmap$Year == 2025, ], "Americas", "temporal", subregion = TRUE) + xlab(NULL) + ylab(NULL) +
+PAHO_temp <- heatmap_base(dt_heatmap[dt_heatmap$Year <= last_full_year, ], "Americas", "temporal", subregion = TRUE) + xlab(NULL) + ylab(NULL) +
   theme(
     plot.title = element_text(size = 28),
     axis.text = element_text(size = 20),
@@ -334,7 +344,7 @@ PAHO_temp <- heatmap_base(dt_heatmap[!dt_heatmap$Year == 2025, ], "Americas", "t
     legend.text = element_text(size = 20)
   )
 
-ASIA_temp <- heatmap_base(dt_heatmap[!dt_heatmap$Year == 2025, ], "Asia", "temporal", subregion = TRUE) + xlab(NULL) + ylab(NULL) +
+ASIA_temp <- heatmap_base(dt_heatmap[dt_heatmap$Year <= last_full_year, ], "Asia", "temporal", subregion = TRUE) + xlab(NULL) + ylab(NULL) +
   theme(
     plot.title = element_text(size = 28),
     axis.text = element_text(size = 20),
@@ -362,8 +372,8 @@ ggsave(paste0(git_path, "assets/figure/heatmap_temporal_", today, ".png"), combi
 
 # interactive
 
-PAHO_spat <- heatmap_base(dt_heatmap[!dt_heatmap$Year == 2025, ], "Americas", "spatial", subregion = FALSE) + xlab(NULL) + ylab(NULL)
-ASIA_spat <- heatmap_base(dt_heatmap[!dt_heatmap$Year == 2025, ], "Asia", "spatial", subregion = FALSE) + xlab(NULL) + ylab(NULL)
+PAHO_spat <- heatmap_base(dt_heatmap[dt_heatmap$Year <= last_full_year, ], "Americas", "spatial", subregion = FALSE) + xlab(NULL) + ylab(NULL)
+ASIA_spat <- heatmap_base(dt_heatmap[dt_heatmap$Year <= last_full_year, ], "Asia", "spatial", subregion = FALSE) + xlab(NULL) + ylab(NULL)
 
 p1 <- ggplotly(PAHO_spat + ggtitle(NULL), tooltip = c("text")) %>% layout(annotations = a)
 p2 <- ggplotly(ASIA_spat + ggtitle(NULL), tooltip = c("text")) %>% layout(annotations = b)
@@ -378,10 +388,10 @@ p <- subplot(style(p1, showlegend = F), p2, nrows = 1, margin = 0.08) %>%
     title = "Best spatial resolution available"
   )
 # htmltools::save_html(p,"assets/figure/heatmap_spatial_.html")
-saveWidget(p, paste0(git_path, "assets/figure/heatmap_spatial_", today, ".html"), selfcontained = T, libdir = "lib")
+saveWidget(p, paste0(git_path, "assets/figure/heatmap_spatial_", today, ".html"), selfcontained = T, libdir = widget_lib)
 
 # image
-PAHO_spat <- heatmap_base(dt_heatmap[!dt_heatmap$Year == 2025, ], "Americas", "spatial", subregion = TRUE) + xlab(NULL) + ylab(NULL) +
+PAHO_spat <- heatmap_base(dt_heatmap[dt_heatmap$Year <= last_full_year, ], "Americas", "spatial", subregion = TRUE) + xlab(NULL) + ylab(NULL) +
   theme(
     plot.title = element_text(size = 28),
     axis.text = element_text(size = 20),
@@ -390,7 +400,7 @@ PAHO_spat <- heatmap_base(dt_heatmap[!dt_heatmap$Year == 2025, ], "Americas", "s
     legend.text = element_text(size = 20)
   )
 
-ASIA_spat <- heatmap_base(dt_heatmap[!dt_heatmap$Year == 2025, ], "Asia", "spatial", subregion = TRUE) + xlab(NULL) + ylab(NULL) +
+ASIA_spat <- heatmap_base(dt_heatmap[dt_heatmap$Year <= last_full_year, ], "Asia", "spatial", subregion = TRUE) + xlab(NULL) + ylab(NULL) +
   theme(
     plot.title = element_text(size = 28),
     axis.text = element_text(size = 20),

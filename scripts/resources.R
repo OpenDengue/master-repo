@@ -1,10 +1,12 @@
 # Splits the three release extracts by OD region into assets/ for the
-# website download explorer. The region of each country comes from
+# website download explorer, as a CSV and a zip file holding only that CSV
+# (script.js downloads the zip). The region of each country comes from
 # heatmap.csv (scripts/heatmap_js.R); countries without an OD region are left
 # out. File names use the region name with every run of non-letters replaced
 # by "_" (for example "North & Central America" -> "North_Central_America");
 # script.js builds the same name. git_path and the release version come from
 # the shared release settings in OpenDengue-Dev.
+library(dplyr)
 source(file.path(
   Sys.getenv("OD_ROOT", "C:/Users/AhyoungLim/Dropbox/WORK/OpenDengue/"),
   "OpenDengue-Dev/release_config.R"
@@ -52,6 +54,8 @@ save_by_region <- function(dataType) {
     file_name <- paste0(git_path, "assets/", dataType, "_extract_", region_file, "_", version_file, ".csv")
 
     write.csv(subset, file_name, row.names = FALSE)
+    # zip with the CSV only, at the top level of the archive
+    zip::zip(sub("[.]csv$", ".zip", file_name), files = basename(file_name), root = dirname(file_name))
   }
 }
 
