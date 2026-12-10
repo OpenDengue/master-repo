@@ -1,5 +1,7 @@
 ---
 title: "OpenDengue gap-filled data"
+aliases:
+  - data_imputed.html
 format:
   html:
     self-contained: false
