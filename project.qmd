@@ -14,7 +14,7 @@ To build and maintain a freely available globally comprehensive database of hist
 
 
 ## Gap-filled data
-In 2026 we added gap-filled data to OpenDengue. These combine the reported monthly dengue cases from the OpenDengue raw data with model estimates for the missing months, for 143 countries from 1990 to 2024. See the [gap-filled data page](data_imputed.html) and the [paper](https://doi.org/10.1038/s41586-026-11419-1) for details.
+In 2026 we added gap-filled data to OpenDengue. These combine the reported monthly dengue cases from the OpenDengue raw data with model estimates for the missing months, for 143 countries from 1990 to 2024. See the [gap-filled data page](gap_filled.html) and the [paper](https://doi.org/10.1038/s41586-026-11419-1) for details.
 
 
 ## The challenge

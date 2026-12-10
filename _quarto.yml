@@ -31,7 +31,7 @@ website:
           - text: "Data (raw data)"
             href: data.qmd
           - text: "Data (gap-filled)"
-            href: data_imputed.qmd
+            href: gap_filled.qmd
       - text: "Project"
         href: project.qmd
       - text: "Methods"

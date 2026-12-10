@@ -24,7 +24,7 @@ require(lubridate)
 pacman::p_load("dplyr", "tidyr", "tidyverse", "knitr")
 ```
 
-<div class="od-announce"><span class="od-new">New</span> OpenDengue V1.4 is now available, with <a href="data.html">raw data</a> up to 2025. We have also added new <a href="data_imputed.html">gap-filled data</a> for 143 countries between 1990 and 2024.</div>
+<div class="od-announce"><span class="od-new">New</span> OpenDengue V1.4 is now available, with <a href="data.html">raw data</a> up to 2025. We have also added new <a href="gap_filled.html">gap-filled data</a> for 143 countries between 1990 and 2024.</div>
 
 <div id="globalCoverageMap" style="width: 100%; height: 500px; margin-top: 10px; margin-bottom: 30px; background-color: transparent;"></div>
 <script>
@@ -291,7 +291,7 @@ OpenDengue provides two types of data:
 | Data | What it is | Use it for |
 |---|---|---|
 | **[Raw data](data.html)** (latest version; currently V1.4) | Dengue case counts from publicly available sources, standardised with no modelling | Values as reported and traceable to the source, weekly or sub-national data, or values for 2025 or before 1990 |
-| **[Gap-filled data](data_imputed.html)** | Reported monthly cases plus model estimates for the missing months, for 143 countries from 1990 to 2024 | A complete monthly series for each country with no missing data |
+| **[Gap-filled data](gap_filled.html)** | Reported monthly cases plus model estimates for the missing months, for 143 countries from 1990 to 2024 | A complete monthly series for each country with no missing data |
 
 ### Suggested citation
 
