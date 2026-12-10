@@ -111,9 +111,9 @@ Download the full gap-filled data or visit the [OpenDengue gap-filling repositor
 The preferred citation for the OpenDengue gap-filled data is the citation of the associated [research paper](https://doi.org/10.1038/s41586-026-11419-1) in addition to the repository link to the version of the data used:
 
 ::: {.citation-box}
-"Lim, A., Joshi, K., Lakshminarayanan, P. et al. Rapid global growth and intensification of dengue since 1990. Nature (2026). <https://doi.org/10.1038/s41586-026-11419-1>"
+Lim A, Joshi K, Lakshminarayanan P, Susong KM, Clarke J, Poongavanan J, Quandelacy TM, Cousin E, Tegally H, Lim JT, Mosser JF, Johansson MA, Hay SI, Brady OJ. Rapid global growth and intensification of dengue since 1990. Nature; 2026. Available from: <https://doi.org/10.1038/s41586-026-11419-1>.
 
-"Lim A, Joshi K, Lakshminarayanan P, Susong KM, Clarke J, Poongavanan J, Quandelacy T, Cousin E, Tegally H, Lim JT, Mosser J, Johansson M, Hay S, Brady O. Data and code for \"Rapid global growth and intensification of dengue since 1990\". Version [1.0.1]. Zenodo; 2026. Available from: <https://doi.org/10.5281/zenodo.23973357>."
+Lim A, Joshi K, Lakshminarayanan P, Susong KM, Clarke J, Poongavanan J, Quandelacy TM, Cousin E, Tegally H, Lim JT, Mosser JF, Johansson MA, Hay SI, Brady OJ. Data and code for \"Rapid global growth and intensification of dengue since 1990\". Version [1.0.1]. Zenodo; 2026. Available from: <https://doi.org/10.5281/zenodo.23973357>.
 :::
 
 ### Data definitions

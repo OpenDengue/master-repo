@@ -300,15 +300,15 @@ Please cite the research paper and the repository version of the data you use.
 ::: {.citation-box}
 **Raw data**
 
-"Clarke J, Lim A, Gupte P, Pigott DM, van Panhuis WG, Brady OJ. [A global dataset of publicly available dengue case count data](https://doi.org/10.1038/s41597-024-03120-7). Sci Data. 2024 Mar 14;11(1):296."
+Clarke J, Lim A, Gupte P, Pigott DM, van Panhuis WG, Brady OJ. [A global dataset of publicly available dengue case count data](https://doi.org/10.1038/s41597-024-03120-7). Sci Data. 2024 Mar 14;11(1):296.
 
-"Clarke J, Lim A, Gupte P, Pigott DM, van Panhuis WG, Brady OJ. OpenDengue: data from the OpenDengue database. Version [1.4]. figshare; 2026. Available from: <https://doi.org/10.6084/m9.figshare.24259573>."
+Clarke J, Lim A, Gupte P, Pigott DM, van Panhuis WG, Brady OJ. OpenDengue: data from the OpenDengue database. Version [1.4]. figshare; 2026. Available from: <https://doi.org/10.6084/m9.figshare.24259573>.
 
 **Gap-filled data**
 
-"Lim, A., Joshi, K., Lakshminarayanan, P. et al. Rapid global growth and intensification of dengue since 1990. Nature (2026). <https://doi.org/10.1038/s41586-026-11419-1>"
+Lim A, Joshi K, Lakshminarayanan P, Susong KM, Clarke J, Poongavanan J, Quandelacy TM, Cousin E, Tegally H, Lim JT, Mosser JF, Johansson MA, Hay SI, Brady OJ. Rapid global growth and intensification of dengue since 1990. Nature; 2026. Available from: <https://doi.org/10.1038/s41586-026-11419-1>.
 
-"Lim A, Joshi K, Lakshminarayanan P, Susong KM, Clarke J, Poongavanan J, Quandelacy T, Cousin E, Tegally H, Lim JT, Mosser J, Johansson M, Hay S, Brady O. Data and code for \"Rapid global growth and intensification of dengue since 1990\". Version [1.0.1]. Zenodo; 2026. Available from: <https://doi.org/10.5281/zenodo.23973357>."
+Lim A, Joshi K, Lakshminarayanan P, Susong KM, Clarke J, Poongavanan J, Quandelacy TM, Cousin E, Tegally H, Lim JT, Mosser JF, Johansson MA, Hay SI, Brady OJ. Data and code for \"Rapid global growth and intensification of dengue since 1990\". Version [1.0.1]. Zenodo; 2026. Available from: <https://doi.org/10.5281/zenodo.23973357>.
 :::
 
 
@@ -431,6 +431,8 @@ OpenDengue draws together and standardises data from multiple sources that enabl
   // Years drawn: 1990 to the latest year with data in the newest release (set once heatmap.csv is read),
   // so a new release with more recent data extends the heatmap without editing this page.
   const YMIN = 1990;
+  // Last year shown. Data for the current, incomplete year (e.g. 2026) are not shown.
+  const YLAST = 2025;
   let YMAX = 2024, YEARS = [];
   // OpenDengue regions, in the order used everywhere on the website
   const REGION_ORDER = ["North & Central America", "Europe, Middle East & North Africa", "East & Southeast Asia", "Caribbean",
@@ -494,7 +496,7 @@ OpenDengue draws together and standardises data from multiple sources that enabl
   function renderRegionSummary() {
     const out = $("covStats");
     if (st.region === "ALL" || st.q.trim()) { out.hidden = true; return; }
-    const sel = rows.filter(r => r.version === st.ver && r.region === st.region && levelOf(r) > 0);
+    const sel = rows.filter(r => r.version === st.ver && r.region === st.region && r.Year <= YMAX && levelOf(r) > 0);
     if (!sel.length) { out.hidden = true; return; }
     const n = new Set(sel.map(r => r.adm_0_name)).size;
     const fine = sel.filter(r => levelOf(r) >= 2).length;
@@ -637,7 +639,7 @@ OpenDengue draws together and standardises data from multiple sources that enabl
       const vers = [...new Set(rows.map(r => r.version))].sort((a, b) => a.localeCompare(b, undefined, {numeric: true}));
       st.ver = vers[vers.length - 1];
       const latestYears = rows.filter(r => r.version === st.ver && LV.T.levels.includes(r[LV.T.col])).map(r => r.Year);
-      if (latestYears.length) YMAX = Math.max(...latestYears);
+      if (latestYears.length) YMAX = Math.min(YLAST, Math.max(...latestYears));
       YEARS = Array.from({length: YMAX - YMIN + 1}, (_, i) => YMIN + i);
       $("covYears").textContent = `${YMIN}–${YMAX}`;
       $("covVer").innerHTML = vers.map(v => `<option value="${esc(v)}"${v === st.ver ? " selected" : ""}>${esc(v.replace(/_/g, "."))}</option>`).join("");
